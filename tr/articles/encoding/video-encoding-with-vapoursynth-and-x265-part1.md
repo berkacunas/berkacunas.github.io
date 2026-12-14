@@ -24,6 +24,7 @@ VapourSynth, öncülü Avisynth'in yetersiz kalmaya başlamasından sonra ortaya
 
 ### Kısaca VapourSynth'in Öncülü Avisynth
 Avisynth, ilk olarak Mayıs 2000 tarihinde, o dönem UC Berkeley'de öğrenci olan Ben Rudiak-Gould tarafından geliştirilmiştir. Geliştirilme gerekçeleri o tarihte, geliştiricisi tarafından Usenet'te paylaştığı `Announcing Avisynth v0.1 - free GPL'd non-linear editing utility` başlıklı bir yazıda anlatılmıştır. Daha sonra bu yazı Avisynth topluluğu tarafından [Original Avisynth Announcement](http://avisynth.nl/index.php/Original_AviSynth_announcement) başlığıyla `Avisynth Wiki` arşivine eklenmiştir. Bu yazıda Rudiak-Gould, Avisynth'i özetle:
+
 * devasa geçici dosyalardan kurtulmak için bir frame server olarak çalışması
 * dönemin video işleme ve encoding yazılımlarının 2 GB'den büyük avi dosyalarını desteklememesi problemini çözmesi
 * kesme/birleştirme gibi doğrusal olmayan (non-linear) kurgu işlemlerini basit komutlarla (.avs dosyalarıyla) otomatikleştirmesi

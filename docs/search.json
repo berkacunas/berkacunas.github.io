@@ -151,7 +151,7 @@
     "href": "tr/index.html#teknik-rehberler",
     "title": "Berk Acunas",
     "section": "Teknik Rehberler",
-    "text": "Teknik Rehberler\nArşivden (2005)\n\nLambert’ın DVD’den DivX’e Encoding Rehberi - Erken dönem MPEG-4 kodlama iş akışlarına dair tarihsel kaynak. 14 Kasım 2026\nDoom9tr İçin AviSynth Denoiser Analizi - Eski AviSynth eklentileriyle film grenini ve kaynak gürültüsünü ele alan 2005 tarihli bir çalışma. 15 Kasım 2026\n\nHazırlanan İçerikler\nŞu an Python, VapourSynth, qaac ve FFmpeg ile kurduğum video encoding pipeline’ı üzerine bir döküman derliyorum.\n\nVapourSynth Otomasyonu: FFmpeg ile dinamik kırpma ve işletim sistemi düzeyinde IPC (vspipe) mimarisi.\nModern Encoding: Yüksek kaliteli HEVC/x265 kodlama iş akışları.\n\nAyrıntılı dokümantasyon ve proje kaynak kodları yakında burada yayınlanacak."
+    "text": "Teknik Rehberler\n\nVideo Encoding\n\nVapourSynth ve x265 ile Video Encoding\n\nBölüm 1: Temeller ve Tarihçe\n\n\nArşivden (2005)\n\nLambert’ın DVD’den DivX’e Encoding Rehberi - Erken dönem MPEG-4 kodlama iş akışlarına dair tarihsel kaynak. 14 Kasım 2026\nDoom9tr İçin AviSynth Denoiser Analizi - Eski AviSynth eklentileriyle film grenini ve kaynak gürültüsünü ele alan 2005 tarihli bir çalışma. 15 Kasım 2026\n\n\n\nHazırlanan İçerikler\nŞu an Python, VapourSynth, qaac ve FFmpeg ile kurduğum video encoding pipeline’ı üzerine bir dökümana devam ediyorum.\n\nVapourSynth Otomasyonu: FFmpeg ile dinamik kırpma ve işletim sistemi düzeyinde IPC (vspipe) mimarisi.\nModern Encoding: Yüksek kaliteli HEVC/x265 kodlama iş akışları.\n\nAyrıntılı dokümantasyon ve proje kaynak kodları yakında burada yayınlanacak."
   },
   {
     "objectID": "tr/articles/astronomy/changing-apparent-size-of-the-sun-in-the-sky-the.html",

@@ -126,7 +126,11 @@ ul.task-list li input[type="checkbox"] {
    
   <ul>
   <li><a href="#doğa-bilimleri" id="toc-doğa-bilimleri" class="nav-link active" data-scroll-target="#doğa-bilimleri">Doğa Bilimleri</a></li>
-  <li><a href="#teknik-rehberler" id="toc-teknik-rehberler" class="nav-link" data-scroll-target="#teknik-rehberler">Teknik Rehberler</a></li>
+  <li><a href="#teknik-rehberler" id="toc-teknik-rehberler" class="nav-link" data-scroll-target="#teknik-rehberler">Teknik Rehberler</a>
+  <ul class="collapse">
+  <li><a href="#video-encoding" id="toc-video-encoding" class="nav-link" data-scroll-target="#video-encoding">Video Encoding</a></li>
+  <li><a href="#hazırlanan-içerikler" id="toc-hazırlanan-içerikler" class="nav-link" data-scroll-target="#hazırlanan-içerikler">Hazırlanan İçerikler</a></li>
+  </ul></li>
   </ul>
 </nav>
     </div>
@@ -145,13 +149,23 @@ ul.task-list li input[type="checkbox"] {
 </section>
 <section id="teknik-rehberler" class="level2">
 <h2 class="anchored" data-anchor-id="teknik-rehberler">Teknik Rehberler</h2>
+<section id="video-encoding" class="level3">
+<h3 class="anchored" data-anchor-id="video-encoding">Video Encoding</h3>
+<ul>
+<li>VapourSynth ve x265 ile Video Encoding
+<ul>
+<li><a href="../tr/articles/encoding/video-encoding-with-vapoursynth-and-x265-part1.html">Bölüm 1: Temeller ve Tarihçe</a></li>
+</ul></li>
+</ul>
 <p><strong>Arşivden (2005)</strong></p>
 <ul>
 <li><a href="../tr/articles/encoding/lambert-s-dvd-to-divx-encoding-guide.html">Lambert’ın DVD’den DivX’e Encoding Rehberi</a> - <em>Erken dönem MPEG-4 kodlama iş akışlarına dair tarihsel kaynak.</em> <code>14 Kasım 2026</code></li>
 <li><a href="../tr/articles/encoding/avisynth-denoiser-analysis-for-doom9tr.html">Doom9tr İçin AviSynth Denoiser Analizi</a> - <em>Eski AviSynth eklentileriyle film grenini ve kaynak gürültüsünü ele alan 2005 tarihli bir çalışma.</em> <code>15 Kasım 2026</code></li>
 </ul>
-<p>Hazırlanan İçerikler</p>
-<p>Şu an Python, VapourSynth, qaac ve FFmpeg ile kurduğum video encoding pipeline’ı üzerine bir döküman derliyorum.</p>
+</section>
+<section id="hazırlanan-içerikler" class="level3">
+<h3 class="anchored" data-anchor-id="hazırlanan-içerikler">Hazırlanan İçerikler</h3>
+<p>Şu an Python, VapourSynth, qaac ve FFmpeg ile kurduğum video encoding pipeline’ı üzerine bir dökümana devam ediyorum.</p>
 <ul>
 <li><strong>VapourSynth Otomasyonu:</strong> FFmpeg ile dinamik kırpma ve işletim sistemi düzeyinde IPC (vspipe) mimarisi.</li>
 <li><strong>Modern Encoding:</strong> Yüksek kaliteli HEVC/x265 kodlama iş akışları.</li>
@@ -159,6 +173,7 @@ ul.task-list li input[type="checkbox"] {
 <p><em>Ayrıntılı dokümantasyon ve proje kaynak kodları yakında burada yayınlanacak.</em></p>
 
 
+</section>
 </section>
 
 </main> <!-- /main -->

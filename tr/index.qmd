@@ -9,7 +9,7 @@ Video işleme akışları, frameserver mimarileri ve kodlama otomasyonu üzerine
 ### Video Encoding
 
 * VapourSynth ve x265 ile Video Encoding
-    * [Bölüm 1: Temeller ve Tarihçe](articles/encoding/video-encoding-with-vapoursynth-and-x265-part1.md)
+    * [Bölüm 1: Temeller ve Tarihçe](articles/encoding/video-encoding-with-vapoursynth-and-x265-part1.md) - `14 Aralık 2026`
 
 **Arşivden (2005)**
 

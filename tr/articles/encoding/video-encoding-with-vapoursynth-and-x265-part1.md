@@ -1,4 +1,16 @@
-# VapourSynth ve x265 ile Video Encoding - Bölüm 1
+---
+title: "VapourSynth ve x265 ile Video Encoding - Bölüm 1"
+owner: "Berk Acunas"
+version: "1.0"
+last-edited: "2026-12-14"
+format:
+  html:
+    include-in-header:
+      - text: |
+          <meta property="og:image" content="https://berkacunas.github.io/assets/images/encoding/video-encoding-with-vapoursynth-and-x265-part1/video-encoding-with-vapoursynth-and-x265-part1-foundations-and-history.jpeg">
+---
+
+![video encoding with vapoursynth and x265 part1 foundations and history](/assets/images/encoding/video-encoding-with-vapoursynth-and-x265-part1/video-encoding-with-vapoursynth-and-x265-part1-foundations-and-history.jpeg)
 
 ## VapourSynth Nedir?
 VapourSynth, Python tabanlı bir kare sunucusu (frame server) ve görüntü işleme motorudur. Bir `frame server` olması sayesinde videoyu işlerken diskte büyük boyutlu geçici dosyalar oluşturmaz, ürettiği görüntüyü doğrudan alacak yazılıma (örneğin bir encoder'a ya da oynatıcıya) kare kare gönderir. 
@@ -26,6 +38,9 @@ VapourSynth, İsveçli elektrik mühendisi ve görüntü işleme uzmanı Fredrik
 
 ## Video Encoder'ların Kısa Tarihçesi
 ### Dijital Video Standartları
+
+![](/assets/images/encoding/video-encoding-with-vapoursynth-and-x265-part1/history-of-digital-video-standards.jpeg)
+
 #### İlk Standartlar (1980'ler)
 Başlıca video kodlama standartları ITU-T (Uluslararası Telekomünikasyon Birliği) ve ISO/IEC (MPEG) tarafından yayınlanır. ITU-T, tüm telekomünikasyon standartlarını A'dan Z'ye kadar harf serilerine bölmüştür ve H serisini `Görsel-işitsel ve multimedya sistemleri`ne ayırmıştır. Tarihte yayınlanan ilk video standardı 1984'te H.120 seri numarası ile yayınlandı. Görüntü kalitesi çok düşüktü ancak dijital videonun 1.5 – 2 Mbps hızındaki hatlardan aktarılabileceğini kanıtladı. 1980'lerin sonuna doğru, önceki seri numaraları yetersiz kaldığından H.200'lü numaralar eklendi ve 260'lı numaraları sadece video kodlamaya ayrıldı.
 

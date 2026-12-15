@@ -1,1 +1,1 @@
-Technical notes, guides and archives.
+Technical notes, projects and archives on software, systems, computing and amateur astronomy.

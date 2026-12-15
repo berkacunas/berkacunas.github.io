@@ -1,4 +1,4 @@
-Technical notes, projects, and archives on video processing workflows, frameserver architectures, and encoding automation.
+Technical notes, projects and archives on software, systems, computing and amateur astronomy.
 
 ## Natural Sciences
 

@@ -1,24 +1,24 @@
 Yazılım, bilişim ve amatör astronomi üzerine teknik notlar, projeler ve arşivler.
 
-## <img src="/assets/icons/sprout.png" width="26" style="vertical-align: top; padding-top: 3px;" alt=""> Doğa Bilimleri
+## <img src="/assets/icons/sprout.png" width="24" style="vertical-align: middle; padding-bottom: 4px;" alt=""> Doğa Bilimleri
 
-### <img src="/assets/icons/telescope.png" width="24" style="vertical-align: middle; padding-bottom: 2px;" alt=""> Astronomi
+### <img src="/assets/icons/telescope.png" width="22" style="vertical-align: middle; padding-bottom: 2px;" alt=""> Astronomi
 
 * [Güneş’in Gökyüzünde Değişen Görünür Büyüklüğü](articles/astronomy/changing-apparent-size-of-the-sun-in-the-sky-the.md) - *Güneş’in gökyüzündeki açısal büyüklüğünün mevsimsel olarak nasıl değiştiğini gösteren amatör teleskop fotoğrafçılığı çalışması.* `24 Kasım 2026`
 
-## <img src="/assets/icons/library-big.png" width="26" style="vertical-align: top; padding-top: 3px;" alt=""> Teknik Rehberler
+## <img src="/assets/icons/library-big.png" width="24" style="vertical-align: middle; padding-bottom: 4px;" alt=""> Teknik Rehberler
 
-### <img src="/assets/icons/film.png" width="24" style="vertical-align: top; padding-top: 2px;" alt=""> Video Encoding
+### <img src="/assets/icons/film.png" width="22" style="vertical-align: middle; padding-bottom: 3px;" alt=""> Video Encoding
 
 * VapourSynth ve x265 ile Video Encoding
     * [Bölüm 1: Temeller ve Tarihçe](articles/encoding/video-encoding-with-vapoursynth-and-x265-part1.md) - `14 Aralık 2026`
 
-<img src="/assets/icons/landmark.png" width="20" style="vertical-align: top; padding-top: 1px;" alt=""> **Arşivden (2005)**
+<img src="/assets/icons/landmark.png" width="18" style="vertical-align: middle; padding-bottom: 3px;" alt=""> **Arşivden (2005)**
 
 * [Lambert’ın DVD’den DivX’e Encoding Rehberi](articles/encoding/lambert-s-dvd-to-divx-encoding-guide.md) - *Erken dönem MPEG-4 kodlama iş akışlarına dair tarihsel kaynak.* `14 Kasım 2026`
 * [Doom9tr İçin AviSynth Denoiser Analizi](articles/encoding/avisynth-denoiser-analysis-for-doom9tr.md) - *Eski AviSynth eklentileriyle film grenini ve kaynak gürültüsünü ele alan 2005 tarihli bir çalışma.* `15 Kasım 2026`
 
-## <img src="/assets/icons/notebook-pen.png" width="26" style="vertical-align: top; padding-top: 4px;" alt=""> Hazırlanan İçerikler
+## <img src="/assets/icons/notebook-pen.png" width="24" style="vertical-align: middle; padding-bottom: 3px;" alt=""> Hazırlanan İçerikler
 
 Şu an Python, VapourSynth, qaac ve FFmpeg ile kurduğum video encoding pipeline'ı üzerine bir dökümana devam ediyorum.
 
@@ -29,7 +29,5 @@ Yazılım, bilişim ve amatör astronomi üzerine teknik notlar, projeler ve ar�
 
 ---
 <p style="font-size: 0.85em; color: #6c757d;">
-  Icons from <a href="https://www.flaticon.com/">Flaticon</a>:<br>
-  - <a href="https://www.flaticon.com/free-icon/video-camera_2972381">Camera icon</a> (Video Encoding) by <a href="https://www.flaticon.com/authors/magnific">magnific</a><br>
-  - <a href="https://www.flaticon.com/free-icon/science_13745923">Telescope icon</a> (Astronomy) by <a href="https://www.flaticon.com/authors/bzzrincantation">bzzrincantation</a><br>
+  İkonlar: <a href="https://lucide.dev/">lucide.dev</a>:<br>
 </p>

@@ -1,21 +1,21 @@
 Technical notes, projects and archives on software, systems, computing and amateur astronomy.
 
-## Natural Sciences
+## <img src="/assets/icons/sprout.png" width="24" style="vertical-align: middle; padding-bottom: 4px;" alt=""> Natural Sciences
 
-### <img src="/assets/icons/science.png" width="24" style="vertical-align: top;" alt=""> Astronomy
+### <img src="/assets/icons/telescope.png" width="22" style="vertical-align: middle; padding-bottom: 2px;" alt=""> Astronomy
 
 * [The Changing Apparent Size of the Sun in the Sky](articles/astronomy/changing-apparent-size-of-the-sun-in-the-sky-the.md) - *An amateur telescope photography study illustrating how the Sun's angular size in the sky varies seasonally.* `24 November 2026`
 
-## Technical Guides
+## <img src="/assets/icons/library-big.png" width="24" style="vertical-align: middle; padding-bottom: 4px;" alt=""> Technical Guides
 
-### <img src="/assets/icons/video-camera.png" width="24" style="vertical-align: top;" alt=""> Video Encoding
+### <img src="/assets/icons/film.png" width="22" style="vertical-align: middle; padding-bottom: 3px;" alt=""> Video Encoding
 
-**From the Archive (2005)**
+<img src="/assets/icons/landmark.png" width="18" style="vertical-align: middle; padding-bottom: 3px;" alt=""> **From the Archive (2005)**
 
 * [Lambert's DVD to DivX Encoding Guide (In-Translation)]() - *Historical reference on early MPEG-4 encoding workflows.* `14 November 2026`
 * [AviSynth Denoiser Analysis for Doom9tr (In-Translation)]() - *A 2005 study on handling film grain and source noise using legacy AviSynth plugins.* `15 November 2026`
 
-## Upcoming Content
+## <img src="/assets/icons/notebook-pen.png" width="24" style="vertical-align: middle; padding-bottom: 3px;" alt=""> Upcoming Content
 
 I am currently compiling documentation and video processing pipelines built with Python, **VapourSynth**, **qaac** and **FFmpeg**. 
 
@@ -26,7 +26,5 @@ I am currently compiling documentation and video processing pipelines built with
 
 ---
 <p style="font-size: 0.85em; color: #6c757d;">
-  Icons from <a href="https://www.flaticon.com/">Flaticon</a>:<br>
-  - <a href="https://www.flaticon.com/free-icon/video-camera_2972381">Camera icon</a> (Video Encoding) by <a href="https://www.flaticon.com/authors/magnific">magnific</a><br>
-  - <a href="https://www.flaticon.com/free-icon/science_13745923">Telescope icon</a> (Astronomy) by <a href="https://www.flaticon.com/authors/bzzrincantation">bzzrincantation</a><br>
+  Icons by <a href="https://lucide.dev/">lucide.dev</a>:<br>
 </p>

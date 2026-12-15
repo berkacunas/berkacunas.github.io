@@ -6,7 +6,7 @@ Yazılım, bilişim ve amatör astronomi üzerine teknik notlar, projeler ve ar�
 
 ## Teknik Rehberler
 
-### Video Encoding
+### <img src="/assets/icons/video-camera.png" width="24" style="vertical-align: middle;" alt=""> Video Encoding
 
 * VapourSynth ve x265 ile Video Encoding
     * [Bölüm 1: Temeller ve Tarihçe](articles/encoding/video-encoding-with-vapoursynth-and-x265-part1.md) - `14 Aralık 2026`

@@ -5,6 +5,9 @@ Technical notes, projects and archives on software, systems, computing and amate
 * [The Changing Apparent Size of the Sun in the Sky](articles/astronomy/changing-apparent-size-of-the-sun-in-the-sky-the.md) - *An amateur telescope photography study illustrating how the Sun's angular size in the sky varies seasonally.* `24 November 2026`
 
 ## Technical Guides
+
+### Video Encoding
+
 **From the Archive (2005)** 
 
 * [Lambert's DVD to DivX Encoding Guide (In-Translation)]() - *Historical reference on early MPEG-4 encoding workflows.* `14 November 2026`

@@ -1,4 +1,4 @@
-Technical notes, projects and archives on software, systems, computing and amateur astronomy.
+Technical notes, projects and archives on software, open source, systems, computing and amateur astronomy.
 
 ## <img src="/assets/icons/sprout.png" width="24" style="vertical-align: middle; padding-bottom: 4px;" alt=""> Natural Sciences
 

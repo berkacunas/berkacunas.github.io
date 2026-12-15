@@ -1,1 +1,1 @@
-Technical notes, projects and archives on software, systems, computing and amateur astronomy.
+Technical notes, projects and archives on software, open source, systems, computing and amateur astronomy.

@@ -1,4 +1,4 @@
-Yazılım, bilişim ve amatör astronomi üzerine teknik notlar, projeler ve arşivler.
+Yazılım, bilişim, açık kaynak ve amatör astronomi üzerine teknik notlar, projeler ve arşivler.
 
 ## <img src="/assets/icons/sprout.png" width="24" style="vertical-align: middle; padding-bottom: 4px;" alt=""> Doğa Bilimleri
 

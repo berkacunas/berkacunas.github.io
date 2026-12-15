@@ -7,7 +7,8 @@ project:
     - "*.md"
     - "!drafts/**"
     - "!notes/**"
-
+    - "!roadmaps/**"
+    
 website:
   title: "Berk Acunas"
   site-url: "https://berkacunas.github.io"

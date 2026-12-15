@@ -42,62 +42,6 @@
     "text": "Filtre dosyalarını incelemek için warpenterprises, avisynth hakkında bilgi için avisynth.nl adresleri faydalı olacaktır. \nconvolution3d https://web.archive.org/web/2016/http://www.avisynth.nl/users/warpenterprises/files/convolution3d_25_dll_20030422.zip\nMaskTools, LimitedSharpen’ın çalışmak için ihtiyaç duyduğu çekirdek eklentidir. https://web.archive.org/web/2008/http://manao4.free.fr/MaskTools-v1.5.8.zip\nLimitedSharpen Script’i. (Dosya yolu, avisynth script’i başında import edilerek kullanılır) LimitedSharpen.avsi\nİyi çalışmalar."
   },
   {
-    "objectID": "roadmaps/encoding/roadmap-of-video-encoding-with-vapoursynth-and-x265.html",
-    "href": "roadmaps/encoding/roadmap-of-video-encoding-with-vapoursynth-and-x265.html",
-    "title": "Berk Acunas",
-    "section": "",
-    "text": "Bölüm 1’de bıraktığın yerden devam ederek tüm süreci kapsayan seri yol haritası:\nBölüm 1: Temeller ve Tarihçe (Yayınlandı)\n\nVapourSynth nedir, ne değildir?\nAviSynth’ten VapourSynth’e geçişin nedenleri (64-bit, multithreading, Python).\nVideo kodlama standartlarının kısa tarihçesi (MPEG / H.26x).\n\nBölüm 2: Kurulum ve İlk .vpy Script’i\n\nİzole Python ortamı (.venv) ve VapourSynth kurulumu.\nvsrepo paket yöneticisi ve kaynak okuyucu (L-SMASH / lsmas) kurulumu.\nİlk .vpy script’inin yazılması ve vspipe --info ile akış doğrulaması.\n\nBölüm 3: Önizleme ve Temel Görüntü İşleme\n\nScript önizleme yöntemleri (ffplay ile borulama ve VapourSynth Editor / VSEdit).\nRenk uzayları (YUV420, 8-bit / 10-bit) ve Mod2/Mod4 kırpma (crop) kuralları.\ncore.std.Crop ve temel yeniden boyutlandırma (resize).\n\nBölüm 4: Saf Borulama (Piping) ve x265 Temelleri\n\nOS seviyesinde borulama (vspipe -c y4m ... - | x265 ...) mantığı ve neden ara dosya yazılmadığı.\nTemel x265 parametreleri: --crf, --preset, --profile, --level, --tune ve 10-bit kodlama.\nKodlama loglarının (QP, frame tipleri, bitrate) okunması.\n\nBölüm 5: İleri Seviye VapourSynth Filtreleme\n\nBanding’i önlemek için 16-bit işleme hattı ve çıkışta 10-bit’e dithering.\nTemizleme ve restorasyon filtreleri: Deinterlacing (QTGMC), Denoising (SMDegrain), Sharpening.\nPython ile dinamik kare analizi (FrameEval ve sahne değişimi yönetimi).\n\nBölüm 6: Demux, Ses İşleme ve Muxing\n\nffprobe / MediaInfo ile akış keşfi (track discovery).\neac3to, mkvextract ve MP4Box ile demux işlemleri.\nFFmpeg → qaac (Apple CoreAudio, TVBR) borulaması ile ses kodlama.\nmkvmerge (MKVToolNix) veya MP4Box ile nihai paketleme (muxing).\n\nBölüm 7: Python ile Otomasyon (Orkestratör Mimarisi)\n\n“Scene” felsefesiyle sorumlulukların ayrılması (CLI katmanı vs. işleme katmanı).\nargparse (subparsers), dataclasses ve subprocess kullanarak uçtan uca bir Python orkestratörü yazma.\n\nİstersen bunu doğrudan Markdown görev listesi (- [x] / - [ ]) formatına çevirip verilebilir hale getireyim."
-  },
-  {
-    "objectID": "tr/index.html",
-    "href": "tr/index.html",
-    "title": "Berk Acunas",
-    "section": "",
-    "text": "Video işleme akışları, frameserver mimarileri ve kodlama otomasyonu üzerine teknik notlar, projeler ve arşivler."
-  },
-  {
-    "objectID": "tr/index.html#doğa-bilimleri",
-    "href": "tr/index.html#doğa-bilimleri",
-    "title": "Berk Acunas",
-    "section": "Doğa Bilimleri",
-    "text": "Doğa Bilimleri\n\nGüneş’in Gökyüzünde Değişen Görünür Büyüklüğü - Güneş’in gökyüzündeki açısal büyüklüğünün mevsimsel olarak nasıl değiştiğini gösteren amatör teleskop fotoğrafçılığı çalışması. 24 Kasım 2026"
-  },
-  {
-    "objectID": "tr/index.html#teknik-rehberler",
-    "href": "tr/index.html#teknik-rehberler",
-    "title": "Berk Acunas",
-    "section": "Teknik Rehberler",
-    "text": "Teknik Rehberler\n\nVideo Encoding\n\nVapourSynth ve x265 ile Video Encoding\n\nBölüm 1: Temeller ve Tarihçe - 14 Aralık 2026\n\n\nArşivden (2005)\n\nLambert’ın DVD’den DivX’e Encoding Rehberi - Erken dönem MPEG-4 kodlama iş akışlarına dair tarihsel kaynak. 14 Kasım 2026\nDoom9tr İçin AviSynth Denoiser Analizi - Eski AviSynth eklentileriyle film grenini ve kaynak gürültüsünü ele alan 2005 tarihli bir çalışma. 15 Kasım 2026\n\n\n\nHazırlanan İçerikler\nŞu an Python, VapourSynth, qaac ve FFmpeg ile kurduğum video encoding pipeline’ı üzerine bir dökümana devam ediyorum.\n\nVapourSynth Otomasyonu: FFmpeg ile dinamik kırpma ve işletim sistemi düzeyinde IPC (vspipe) mimarisi.\nModern Encoding: Yüksek kaliteli HEVC/x265 kodlama iş akışları.\n\nAyrıntılı dokümantasyon ve proje kaynak kodları yakında burada yayınlanacak."
-  },
-  {
-    "objectID": "en/index.html",
-    "href": "en/index.html",
-    "title": "Berk Acunas",
-    "section": "",
-    "text": "Technical notes, projects and archives on software, systems, computing and amateur astronomy."
-  },
-  {
-    "objectID": "en/index.html#natural-sciences",
-    "href": "en/index.html#natural-sciences",
-    "title": "Berk Acunas",
-    "section": "Natural Sciences",
-    "text": "Natural Sciences\n\nThe Changing Apparent Size of the Sun in the Sky - An amateur telescope photography study illustrating how the Sun’s angular size in the sky varies seasonally. 24 November 2026"
-  },
-  {
-    "objectID": "en/index.html#technical-guides",
-    "href": "en/index.html#technical-guides",
-    "title": "Berk Acunas",
-    "section": "Technical Guides",
-    "text": "Technical Guides\nFrom the Archive (2005)\n\nLambert’s DVD to DivX Encoding Guide (In-Translation) - Historical reference on early MPEG-4 encoding workflows. 14 November 2026\nAviSynth Denoiser Analysis for Doom9tr (In-Translation) - A 2005 study on handling film grain and source noise using legacy AviSynth plugins. 15 November 2026"
-  },
-  {
-    "objectID": "en/index.html#upcoming-content",
-    "href": "en/index.html#upcoming-content",
-    "title": "Berk Acunas",
-    "section": "Upcoming Content",
-    "text": "Upcoming Content\nI am currently compiling documentation and video processing pipelines built with Python, VapourSynth, qaac and FFmpeg.\n\nVapourSynth Automation: Dynamic cropping with FFmpeg and OS-level IPC (vspipe) architecture.\nModern Encoding: High-quality HEVC/x265 encode workflows.\n\nDetailed documentation and project source codes will be published here soon."
-  },
-  {
     "objectID": "en/articles/astronomy/changing-apparent-size-of-the-sun-in-the-sky-the.html",
     "href": "en/articles/astronomy/changing-apparent-size-of-the-sun-in-the-sky-the.html",
     "title": "The Sun’s Changing Apparent Size in the Sky",
@@ -159,6 +103,55 @@
     "title": "The Sun’s Changing Apparent Size in the Sky",
     "section": "Further Reading",
     "text": "Further Reading\n[1]: The Moon’s Apsidal Motion\n\nTranslated from Turkish with Smartcat AI assistance; reviewed and refined by the author (last edited 26 November 2026, v1.0)."
+  },
+  {
+    "objectID": "en/index.html",
+    "href": "en/index.html",
+    "title": "Berk Acunas",
+    "section": "",
+    "text": "Technical notes, projects and archives on software, systems, computing and amateur astronomy."
+  },
+  {
+    "objectID": "en/index.html#natural-sciences",
+    "href": "en/index.html#natural-sciences",
+    "title": "Berk Acunas",
+    "section": "Natural Sciences",
+    "text": "Natural Sciences\n\nThe Changing Apparent Size of the Sun in the Sky - An amateur telescope photography study illustrating how the Sun’s angular size in the sky varies seasonally. 24 November 2026"
+  },
+  {
+    "objectID": "en/index.html#technical-guides",
+    "href": "en/index.html#technical-guides",
+    "title": "Berk Acunas",
+    "section": "Technical Guides",
+    "text": "Technical Guides\nFrom the Archive (2005)\n\nLambert’s DVD to DivX Encoding Guide (In-Translation) - Historical reference on early MPEG-4 encoding workflows. 14 November 2026\nAviSynth Denoiser Analysis for Doom9tr (In-Translation) - A 2005 study on handling film grain and source noise using legacy AviSynth plugins. 15 November 2026"
+  },
+  {
+    "objectID": "en/index.html#upcoming-content",
+    "href": "en/index.html#upcoming-content",
+    "title": "Berk Acunas",
+    "section": "Upcoming Content",
+    "text": "Upcoming Content\nI am currently compiling documentation and video processing pipelines built with Python, VapourSynth, qaac and FFmpeg.\n\nVapourSynth Automation: Dynamic cropping with FFmpeg and OS-level IPC (vspipe) architecture.\nModern Encoding: High-quality HEVC/x265 encode workflows.\n\nDetailed documentation and project source codes will be published here soon."
+  },
+  {
+    "objectID": "tr/index.html",
+    "href": "tr/index.html",
+    "title": "Berk Acunas",
+    "section": "",
+    "text": "Video işleme akışları, frameserver mimarileri ve kodlama otomasyonu üzerine teknik notlar, projeler ve arşivler."
+  },
+  {
+    "objectID": "tr/index.html#doğa-bilimleri",
+    "href": "tr/index.html#doğa-bilimleri",
+    "title": "Berk Acunas",
+    "section": "Doğa Bilimleri",
+    "text": "Doğa Bilimleri\n\nGüneş’in Gökyüzünde Değişen Görünür Büyüklüğü - Güneş’in gökyüzündeki açısal büyüklüğünün mevsimsel olarak nasıl değiştiğini gösteren amatör teleskop fotoğrafçılığı çalışması. 24 Kasım 2026"
+  },
+  {
+    "objectID": "tr/index.html#teknik-rehberler",
+    "href": "tr/index.html#teknik-rehberler",
+    "title": "Berk Acunas",
+    "section": "Teknik Rehberler",
+    "text": "Teknik Rehberler\n\nVideo Encoding\n\nVapourSynth ve x265 ile Video Encoding\n\nBölüm 1: Temeller ve Tarihçe - 14 Aralık 2026\n\n\nArşivden (2005)\n\nLambert’ın DVD’den DivX’e Encoding Rehberi - Erken dönem MPEG-4 kodlama iş akışlarına dair tarihsel kaynak. 14 Kasım 2026\nDoom9tr İçin AviSynth Denoiser Analizi - Eski AviSynth eklentileriyle film grenini ve kaynak gürültüsünü ele alan 2005 tarihli bir çalışma. 15 Kasım 2026\n\n\n\nHazırlanan İçerikler\nŞu an Python, VapourSynth, qaac ve FFmpeg ile kurduğum video encoding pipeline’ı üzerine bir dökümana devam ediyorum.\n\nVapourSynth Otomasyonu: FFmpeg ile dinamik kırpma ve işletim sistemi düzeyinde IPC (vspipe) mimarisi.\nModern Encoding: Yüksek kaliteli HEVC/x265 kodlama iş akışları.\n\nAyrıntılı dokümantasyon ve proje kaynak kodları yakında burada yayınlanacak."
   },
   {
     "objectID": "tr/articles/astronomy/changing-apparent-size-of-the-sun-in-the-sky-the.html",

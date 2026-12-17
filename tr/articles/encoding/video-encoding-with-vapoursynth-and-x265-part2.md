@@ -13,7 +13,7 @@ format:
 ![](/assets/images/encoding/video-encoding-with-vapoursynth-and-x265/part2/cover-of-vapoursynth-installation-in-python-venv.jpeg)
 
 ## Python ile Sanal Ortam Kurulumu
-Bu yazıda paket yöneticisi ve sanal ortam aracı olarak, alternatiflerine kıyasla daha geniş bir çevre tarafından bilindiğini düşündüğüm `pip` ve `venv`'i kullanacağım. Böylece; `virtualenv`, `uv`, `poetry` gibi alternatif araçları tercih edenler burada yapacaklarımızın aynısını tercih ettikleri alternatif paket yöneticisi ve sanal ortam araçlarına uyarlamakta zorlanmayacaklardır.
+Bu yazıda paket yöneticisi ve sanal ortam aracı olarak, alternatiflerine kıyasla daha geniş bir çevre tarafından bilindiği için `pip` ve `venv`'i kullanacağım. Böylece; `virtualenv`, `uv`, `poetry` gibi alternatif araçları tercih edenler burada yapacaklarımızın aynısını tercih ettikleri alternatif paket yöneticisi ve sanal ortam araçlarına uyarlamakta zorlanmayacaklardır.
 
 ### Python Kurulumu
 Python [python.org/downloads](https://www.python.org/downloads/) adresinden indirilip kurulabilir.
@@ -31,7 +31,7 @@ Eğer kurulu değilse kurmak için aşağıdaki komut çalıştırılır:
 python -m ensurepip --upgrade
 ```
 
-Bazı durumlarda yukarıdaki komut ile pip kurulumunda sorun yaşanabilmektedir. Sorun yaşanması durumunda pip, Python kurulumundan bağımsız olarak, resmi kurulum script'i get-pip.py ile kurulabilir. İlk olarak kurulum script'i [https://bootstrap.pypa.io/get-pip.py](https://bootstrap.pypa.io/get-pip.py) adresinden indirilir ve komut satırından indirildiği dizine gidilerek aşağıdaki komut çalıştırılır.
+Bazı durumlarda yukarıdaki komut ile pip kurulumunda sorun yaşanabilmektedir. Sorun yaşanması durumunda pip, Python kurulumundan bağımsız olarak, resmi kurulum script'i `get-pip.py` ile kurulabilir. İlk olarak kurulum script'i [https://bootstrap.pypa.io/get-pip.py](https://bootstrap.pypa.io/get-pip.py) adresinden indirilir ve komut satırından indirildiği dizine gidilerek aşağıdaki komut çalıştırılır.
 
 ```bash
 python get-pip.py
@@ -77,7 +77,7 @@ deactivate
 
 Sanal Ortam artık hazır ve çalıştığına göre VapourSynth'i güvenle bu sanal ortamın içine kurabiliriz.
 
-### VaporSynth Kurulumu
+### VapourSynth Kurulumu
 
 Sanal ortam aktifken aşağıdaki komutu çalıştıralım.
 
@@ -106,7 +106,7 @@ Configuration successfully written to
 C:\Users\<username>\AppData\Roaming\vapoursynth\vapoursynth.toml
 ```
 
-Diğer uygulamaların VapourSynth kütüphanesine erişebilmesi için `VSSCRIPT_PATH` ortam değişkenini set etmek için aşağıdaki komut opsiyonel olarak çalıştırılabilir.
+Opsiyonel olarak, diğer uygulamaların VapourSynth kütüphanesine erişebilmesi için `VSSCRIPT_PATH` ortam değişkenini set etmek gerekebilir.
 
 ```bash
 vapoursynth register-install

@@ -166,7 +166,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   <li><a href="#python-kurulumu" id="toc-python-kurulumu" class="nav-link" data-scroll-target="#python-kurulumu">Python Kurulumu</a></li>
   <li><a href="#pip-kurulumu" id="toc-pip-kurulumu" class="nav-link" data-scroll-target="#pip-kurulumu">pip Kurulumu</a></li>
   <li><a href="#sanal-ortam-kurulumu-ve-çalıştırılması" id="toc-sanal-ortam-kurulumu-ve-çalıştırılması" class="nav-link" data-scroll-target="#sanal-ortam-kurulumu-ve-çalıştırılması">Sanal Ortam Kurulumu ve Çalıştırılması</a></li>
-  <li><a href="#vaporsynth-kurulumu" id="toc-vaporsynth-kurulumu" class="nav-link" data-scroll-target="#vaporsynth-kurulumu">VaporSynth Kurulumu</a></li>
+  <li><a href="#vapoursynth-kurulumu" id="toc-vapoursynth-kurulumu" class="nav-link" data-scroll-target="#vapoursynth-kurulumu">VapourSynth Kurulumu</a></li>
   </ul></li>
   </ul>
 </nav>
@@ -196,7 +196,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <p><img src="../../../assets/images/encoding/video-encoding-with-vapoursynth-and-x265/part2/cover-of-vapoursynth-installation-in-python-venv.jpeg" class="img-fluid"></p>
 <section id="python-ile-sanal-ortam-kurulumu" class="level2">
 <h2 class="anchored" data-anchor-id="python-ile-sanal-ortam-kurulumu">Python ile Sanal Ortam Kurulumu</h2>
-<p>Bu yazıda paket yöneticisi ve sanal ortam aracı olarak, alternatiflerine kıyasla daha geniş bir çevre tarafından bilindiğini düşündüğüm <code>pip</code> ve <code>venv</code>’i kullanacağım. Böylece; <code>virtualenv</code>, <code>uv</code>, <code>poetry</code> gibi alternatif araçları tercih edenler burada yapacaklarımızın aynısını tercih ettikleri alternatif paket yöneticisi ve sanal ortam araçlarına uyarlamakta zorlanmayacaklardır.</p>
+<p>Bu yazıda paket yöneticisi ve sanal ortam aracı olarak, alternatiflerine kıyasla daha geniş bir çevre tarafından bilindiği için <code>pip</code> ve <code>venv</code>’i kullanacağım. Böylece; <code>virtualenv</code>, <code>uv</code>, <code>poetry</code> gibi alternatif araçları tercih edenler burada yapacaklarımızın aynısını tercih ettikleri alternatif paket yöneticisi ve sanal ortam araçlarına uyarlamakta zorlanmayacaklardır.</p>
 <section id="python-kurulumu" class="level3">
 <h3 class="anchored" data-anchor-id="python-kurulumu">Python Kurulumu</h3>
 <p>Python <a href="https://www.python.org/downloads/">python.org/downloads</a> adresinden indirilip kurulabilir.</p>
@@ -207,7 +207,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="ex">python</span> <span class="at">-m</span> pip <span class="at">--version</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <p>Eğer kurulu değilse kurmak için aşağıdaki komut çalıştırılır:</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb2"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="ex">python</span> <span class="at">-m</span> ensurepip <span class="at">--upgrade</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<p>Bazı durumlarda yukarıdaki komut ile pip kurulumunda sorun yaşanabilmektedir. Sorun yaşanması durumunda pip, Python kurulumundan bağımsız olarak, resmi kurulum script’i get-pip.py ile kurulabilir. İlk olarak kurulum script’i <a href="https://bootstrap.pypa.io/get-pip.py">https://bootstrap.pypa.io/get-pip.py</a> adresinden indirilir ve komut satırından indirildiği dizine gidilerek aşağıdaki komut çalıştırılır.</p>
+<p>Bazı durumlarda yukarıdaki komut ile pip kurulumunda sorun yaşanabilmektedir. Sorun yaşanması durumunda pip, Python kurulumundan bağımsız olarak, resmi kurulum script’i <code>get-pip.py</code> ile kurulabilir. İlk olarak kurulum script’i <a href="https://bootstrap.pypa.io/get-pip.py">https://bootstrap.pypa.io/get-pip.py</a> adresinden indirilir ve komut satırından indirildiği dizine gidilerek aşağıdaki komut çalıştırılır.</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb3"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="ex">python</span> get-pip.py</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <p>pip versiyonu kontrol edildiğinde versiyon numarasını ekrana yazıyorsa artık pip sistemimize kurulmuştur.</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb4"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="ex">python</span> <span class="at">-m</span> pip <span class="at">--version</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
@@ -234,8 +234,8 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb9"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a><span class="ex">deactivate</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <p>Sanal Ortam artık hazır ve çalıştığına göre VapourSynth’i güvenle bu sanal ortamın içine kurabiliriz.</p>
 </section>
-<section id="vaporsynth-kurulumu" class="level3">
-<h3 class="anchored" data-anchor-id="vaporsynth-kurulumu">VaporSynth Kurulumu</h3>
+<section id="vapoursynth-kurulumu" class="level3">
+<h3 class="anchored" data-anchor-id="vapoursynth-kurulumu">VapourSynth Kurulumu</h3>
 <p>Sanal ortam aktifken aşağıdaki komutu çalıştıralım.</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb10"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a><span class="ex">pip</span> install vapoursynth</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <p>Kurulum tamamlandığında komut satırında <code>Successfully installed vapoursynth-82</code> yazısı görünür. (Sondaki 82 sayısı versiyon numarasıdır)</p>
@@ -258,7 +258,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <p>Komutun çalışması başarı ile sonlandığında aşağıdaki gibi bir çıktı üretir.</p>
 <pre class="text"><code>Configuration successfully written to 
 C:\Users\&lt;username&gt;\AppData\Roaming\vapoursynth\vapoursynth.toml</code></pre>
-<p>Diğer uygulamaların VapourSynth kütüphanesine erişebilmesi için <code>VSSCRIPT_PATH</code> ortam değişkenini set etmek için aşağıdaki komut opsiyonel olarak çalıştırılabilir.</p>
+<p>Opsiyonel olarak, diğer uygulamaların VapourSynth kütüphanesine erişebilmesi için <code>VSSCRIPT_PATH</code> ortam değişkenini set etmek gerekebilir.</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb13"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb13-1"><a href="#cb13-1" aria-hidden="true" tabindex="-1"></a><span class="ex">vapoursynth</span> register-install</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <p>VapourSynth’in sanal ortama başarı ile kurulup kurulmadığını komut satırında edelim.</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb14"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb14-1"><a href="#cb14-1" aria-hidden="true" tabindex="-1"></a><span class="ex">python</span> <span class="at">-c</span> <span class="st">"from vapoursynth import core; print(str(core))"</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>

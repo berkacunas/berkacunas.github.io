@@ -112,7 +112,7 @@ Opsiyonel olarak, diğer uygulamaların VapourSynth kütüphanesine erişebilmes
 vapoursynth register-install
 ```
 
-VapourSynth'in sanal ortama başarı ile kurulup kurulmadığını komut satırında edelim.
+VapourSynth'in sanal ortama başarı ile kurulup kurulmadığını komut satırında kontrol edelim.
 
 ```bash
 python -c "from vapoursynth import core; print(str(core))"

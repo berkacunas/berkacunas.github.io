@@ -25,10 +25,11 @@ Yazılım, bilişim, açık kaynak ve amatör astronomi üzerine teknik notlar, 
 
 *  **VapourSynth Otomasyonu:** FFmpeg ile dinamik kırpma ve işletim sistemi düzeyinde IPC (vspipe) mimarisi.
 *  **Modern Encoding:** Yüksek kaliteli HEVC/x265 kodlama iş akışları.
+*  **Ses Kodlama:** qaac ile AAC-LC ve HE-AACv2 ses kodlama.
 
 *Ayrıntılı dokümantasyon ve proje kaynak kodları yakında burada yayınlanacak.* 
 
 ---
 <p style="font-size: 0.85em; color: #6c757d;">
-  İkonlar: <a href="https://lucide.dev/">lucide.dev</a>:<br>
+  İkonlar: <a href="https://lucide.dev/">lucide.dev</a><br>
 </p>

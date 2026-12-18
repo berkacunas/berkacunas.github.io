@@ -19,6 +19,10 @@ Yazılım, bilişim, açık kaynak ve amatör astronomi üzerine teknik notlar, 
 * [Lambert’ın DVD’den DivX’e Encoding Rehberi](articles/encoding/lambert-s-dvd-to-divx-encoding-guide.md) - *Erken dönem MPEG-4 kodlama iş akışlarına dair tarihsel kaynak.* `14 Kasım 2026`
 * [Doom9tr İçin AviSynth Denoiser Analizi](articles/encoding/avisynth-denoiser-analysis-for-doom9tr.md) - *Eski AviSynth eklentileriyle film grenini ve kaynak gürültüsünü ele alan 2005 tarihli bir çalışma.* `15 Kasım 2026`
 
+### Versiyon Kontrolü
+* [Git ile Dosya Versiyon Yönetimi](articles/versioning/git-file-versioning-management.md) - *Git ile dosya versiyon yönetimi üzerine bir rehber.* `18 Aralık 2026`
+
+
 ## <img src="/assets/icons/notebook-pen.png" width="24" style="vertical-align: middle; padding-bottom: 3px;" alt=""> Hazırlanan İçerikler
 
 Şu an Python, VapourSynth, qaac ve FFmpeg ile kurduğum video encoding pipeline'ı üzerine bir dökümana devam ediyorum.

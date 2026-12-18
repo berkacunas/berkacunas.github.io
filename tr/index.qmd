@@ -13,6 +13,7 @@ Yazılım, bilişim, açık kaynak ve amatör astronomi üzerine teknik notlar, 
 * VapourSynth ve x265 ile Video Encoding
     * [Bölüm 1: Temeller ve Tarihçe](articles/encoding/video-encoding-with-vapoursynth-and-x265-part1.md) - `14 Aralık 2026`
     * [Bölüm 2: Python Ortamında VapourSynth Kurulumu](articles/encoding/video-encoding-with-vapoursynth-and-x265-part2.md) - `17 Aralık 2026`
+    * [Bölüm 3: Çekirdek VapourSynth Kütüphanesi](articles/encoding/video-encoding-with-vapoursynth-and-x265-part3.md) - `18 Aralık 2026`
 
 <img src="/assets/icons/landmark.png" width="18" style="vertical-align: middle; padding-bottom: 4px;" alt=""> **Arşivden (2005)**
 

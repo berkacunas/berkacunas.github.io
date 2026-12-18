@@ -8,7 +8,7 @@ Yazılım, bilişim, açık kaynak ve amatör astronomi üzerine teknik notlar, 
 
 ## <img src="/assets/icons/library-big.png" width="24" style="vertical-align: middle; padding-bottom: 4px;" alt=""> Teknik Rehberler
 
-### <img src="/assets/icons/film.png" width="22" style="vertical-align: middle; padding-bottom: 3px;" alt=""> Video Encoding
+### <img src="/assets/icons/film.png" width="22" style="vertical-align: middle; padding-bottom: 4px;" alt=""> Video Encoding
 
 * VapourSynth ve x265 ile Video Encoding
     * [Bölüm 1: Temeller ve Tarihçe](articles/encoding/video-encoding-with-vapoursynth-and-x265-part1.md) - `14 Aralık 2026`

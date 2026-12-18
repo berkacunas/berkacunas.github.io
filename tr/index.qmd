@@ -30,6 +30,7 @@ Yazılım, bilişim, açık kaynak ve amatör astronomi üzerine teknik notlar, 
 *  **VapourSynth Otomasyonu:** FFmpeg ile dinamik kırpma ve işletim sistemi düzeyinde IPC (vspipe) mimarisi.
 *  **Modern Encoding:** Yüksek kaliteli HEVC/x265 kodlama iş akışları.
 *  **Ses Kodlama:** qaac ile AAC-LC ve HE-AACv2 ses kodlama.
+*  **Linux Sistem Yönetimi:** Dosya Erişim İzinleri.
 
 *Ayrıntılı dokümantasyon ve proje kaynak kodları yakında burada yayınlanacak.* 
 

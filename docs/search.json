@@ -179,7 +179,7 @@
     "href": "tr/index.html#hazırlanan-içerikler",
     "title": "Berk Acunas",
     "section": " Hazırlanan İçerikler",
-    "text": "Hazırlanan İçerikler\nŞu an Python, VapourSynth, qaac ve FFmpeg ile kurduğum video encoding pipeline’ı üzerine bir dökümana devam ediyorum.\n\nVapourSynth Otomasyonu: FFmpeg ile dinamik kırpma ve işletim sistemi düzeyinde IPC (vspipe) mimarisi.\nModern Encoding: Yüksek kaliteli HEVC/x265 kodlama iş akışları.\nSes Kodlama: qaac ile AAC-LC ve HE-AACv2 ses kodlama.\n\nAyrıntılı dokümantasyon ve proje kaynak kodları yakında burada yayınlanacak.\n\n\nİkonlar: lucide.dev"
+    "text": "Hazırlanan İçerikler\nŞu an Python, VapourSynth, qaac ve FFmpeg ile kurduğum video encoding pipeline’ı üzerine bir dökümana devam ediyorum.\n\nVapourSynth Otomasyonu: FFmpeg ile dinamik kırpma ve işletim sistemi düzeyinde IPC (vspipe) mimarisi.\nModern Encoding: Yüksek kaliteli HEVC/x265 kodlama iş akışları.\nSes Kodlama: qaac ile AAC-LC ve HE-AACv2 ses kodlama.\nLinux Sistem Yönetimi: Dosya Erişim İzinleri.\n\nAyrıntılı dokümantasyon ve proje kaynak kodları yakında burada yayınlanacak.\n\n\nİkonlar: lucide.dev"
   },
   {
     "objectID": "todo/encoding/vapoursynth-corelib-described.html",

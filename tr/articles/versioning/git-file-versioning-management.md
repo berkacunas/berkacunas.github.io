@@ -59,7 +59,7 @@ git diff <dosya_geçmiş_versiyon_hash> <filename>
 git diff 63ee9fe src/main.py
 ```
 
-# Dosyayı Önceki Versiyonuna Geri Döndürme
+# Dosyayı Önceki Versiyona Geri Döndürme
 Dosyayı commit history'sinden geçmiş bir versiyonuna kalıcı olarak geri döndürmek için o commit'in hash numarası ve `git restore` komutu kullanılır.
 
 Sentaksı:
@@ -84,3 +84,6 @@ Dosya git restore ile eski versiyona geri döndürüldükten sonra henüz commit
 ```bash
 git restore dosya.md
 ```
+
+---
+v1.0

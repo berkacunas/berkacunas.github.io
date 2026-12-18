@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>vapoursynth-corelib-described – Berk Acunas</title>
+<title>VapourSynth ve x265 ile Video Encoding - Bölüm 3: Çekirdek VapourSynth Kütüphanesi – Berk Acunas</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -26,27 +26,62 @@ ul.task-list li input[type="checkbox"] {
   margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
   vertical-align: middle;
 }
+/* CSS for syntax highlighting */
+html { -webkit-text-size-adjust: 100%; }
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+  }
+pre.numberSource { margin-left: 3em;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
 </style>
 
 
-<script src="../../site_libs/quarto-nav/quarto-nav.js"></script>
-<script src="../../site_libs/quarto-nav/headroom.min.js"></script>
-<script src="../../site_libs/clipboard/clipboard.min.js"></script>
-<script src="../../site_libs/quarto-search/autocomplete.umd.js"></script>
-<script src="../../site_libs/quarto-search/fuse.min.js"></script>
-<script src="../../site_libs/quarto-search/quarto-search.js"></script>
-<meta name="quarto:offset" content="../../">
-<script src="../../site_libs/quarto-html/quarto.js" type="module"></script>
-<script src="../../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
-<script src="../../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
-<script src="../../site_libs/quarto-html/popper.min.js"></script>
-<script src="../../site_libs/quarto-html/tippy.umd.min.js"></script>
-<script src="../../site_libs/quarto-html/anchor.min.js"></script>
-<link href="../../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
-<script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
-<link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../../site_libs/bootstrap/bootstrap-48eea8e06ff06eb442a2daacfce5ac08.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script src="../../../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../../../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../../../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../../../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../../../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../../../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../../../">
+<script src="../../../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../../../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../../../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="../../../site_libs/quarto-html/popper.min.js"></script>
+<script src="../../../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../../../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../../../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../../../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../../../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../../../site_libs/bootstrap/bootstrap-48eea8e06ff06eb442a2daacfce5ac08.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -76,6 +111,7 @@ ul.task-list li input[type="checkbox"] {
 }</script>
 
 
+
 </head>
 
 <body class="nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
@@ -85,7 +121,7 @@ ul.task-list li input[type="checkbox"] {
     <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
-    <a class="navbar-brand" href="../../index.html">
+    <a class="navbar-brand" href="../../../index.html">
     <span class="navbar-title">Berk Acunas</span>
     </a>
   </div>
@@ -95,17 +131,17 @@ ul.task-list li input[type="checkbox"] {
           <div class="collapse navbar-collapse" id="navbarCollapse">
             <ul class="navbar-nav navbar-nav-scroll me-auto">
   <li class="nav-item">
-    <a class="nav-link" href="../../en/index.html"> 
+    <a class="nav-link" href="../../../en/index.html"> 
 <span class="menu-text">Home</span></a>
   </li>  
 </ul>
             <ul class="navbar-nav navbar-nav-scroll ms-auto">
   <li class="nav-item">
-    <a class="nav-link" href="../../en/index.html"> 
+    <a class="nav-link" href="../../../en/index.html"> 
 <span class="menu-text">🇬🇧 EN</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="../../tr/index.html"> 
+    <a class="nav-link" href="../../../tr/index.html"> 
 <span class="menu-text">🇹🇷 TR</span></a>
   </li>  
 </ul>
@@ -125,22 +161,92 @@ ul.task-list li input[type="checkbox"] {
     <h2 id="toc-title">On this page</h2>
    
   <ul>
-  <li><a href="#çekirdek-kütüphane-ile-eklentisiz-neler-yapılabilir" id="toc-çekirdek-kütüphane-ile-eklentisiz-neler-yapılabilir" class="nav-link active" data-scroll-target="#çekirdek-kütüphane-ile-eklentisiz-neler-yapılabilir">1. Çekirdek Kütüphane ile (Eklentisiz) Neler Yapılabilir?</a></li>
-  <li><a href="#harici-eklentiler-.dll.so-nerede-zorunlu-hale-gelir" id="toc-harici-eklentiler-.dll.so-nerede-zorunlu-hale-gelir" class="nav-link" data-scroll-target="#harici-eklentiler-.dll.so-nerede-zorunlu-hale-gelir">2. Harici Eklentiler (<code>.dll</code>/<code>.so</code>) Nerede Zorunlu Hale Gelir?</a></li>
+  <li><a href="#core-kütüphanesi" id="toc-core-kütüphanesi" class="nav-link active" data-scroll-target="#core-kütüphanesi">core Kütüphanesi</a></li>
+  <li><a href="#vapoursynth-script-dosyası" id="toc-vapoursynth-script-dosyası" class="nav-link" data-scroll-target="#vapoursynth-script-dosyası">VapourSynth Script Dosyası</a></li>
+  <li><a href="#core-nesnesi" id="toc-core-nesnesi" class="nav-link" data-scroll-target="#core-nesnesi">core Nesnesi</a></li>
+  <li><a href="#core-içindeki-plugin-kütüphaneleri" id="toc-core-içindeki-plugin-kütüphaneleri" class="nav-link" data-scroll-target="#core-içindeki-plugin-kütüphaneleri">core İçindeki Plugin Kütüphaneleri</a></li>
+  <li><a href="#hello-vapoursynth-programı" id="toc-hello-vapoursynth-programı" class="nav-link" data-scroll-target="#hello-vapoursynth-programı">“Hello VapourSynth!” Programı</a></li>
   </ul>
 </nav>
     </div>
 <!-- main -->
-<main class="content" id="quarto-document-content" tabindex="-1"><header id="title-block-header" class="quarto-title-block"></header>
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">VapourSynth ve x265 ile Video Encoding - Bölüm 3: Çekirdek VapourSynth Kütüphanesi</h1>
+</div>
 
 
 
+<div class="quarto-title-meta">
 
-<p>Evet, VapourSynth’in kendi yerleşik (<strong>built-in</strong>) çekirdek kütüphanesi vardır. Ancak bu çekirdeğin kapsamını anlamak için önce en kritik gerçeği netleştirmek gerekir: <strong>Sıfır eklentiyle (hiç <code>.dll</code>/<code>.so</code> yüklemeden) VapourSynth tek bir <code>.mp4</code> veya <code>.mkv</code> dosyasını bile açamaz.</strong></p>
-<p>Bu bir eksiklik değil, bilinçli bir mimari tercihtir. VapourSynth çekirdeği, içine ağır kodek çözücüleri (FFmpeg/libavcodec gibi) gömmeden hafif ve modüler kalmak üzere tasarlanmıştır; videoyu diskten okuyup kareye çevirme işini tamamen harici <strong>source plugin</strong>’lere (<code>lsmas</code>, <code>bestsource</code>, <code>ffms2</code> vb.) bırakır.</p>
-<section id="çekirdek-kütüphane-ile-eklentisiz-neler-yapılabilir" class="level3">
-<h3 class="anchored" data-anchor-id="çekirdek-kütüphane-ile-eklentisiz-neler-yapılabilir">1. Çekirdek Kütüphane ile (Eklentisiz) Neler Yapılabilir?</h3>
-<p><code>pip install vapoursynth</code> kurduğun anda <code>vs.core</code> altında üç temel yerleşik ad alanı (namespace) hazır gelir:</p>
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p><img src="../../../assets/images/encoding/video-encoding-with-vapoursynth-and-x265/part3/cover-of-core-vapoursynth-library.jpeg" class="img-fluid"></p>
+<section id="core-kütüphanesi" class="level2">
+<h2 class="anchored" data-anchor-id="core-kütüphanesi">core Kütüphanesi</h2>
+<p>VapourSynth kendi yerleşik, <code>core</code> isimli çekirdek (built-in) kütüphanesi ile birlikte gelir. Ancak bu kütüphane ile, harici plugin’ler kullanılmadan tek bir .mp4 ya da .mkv dosyasını bile açmak mümkün değildir. Bu bilinçli bir tasarım kararıdır. VapourSynth hafif ve modüler olması için tasarlanmıştır. Asıl işi plugin’lere bırakır.</p>
+<p><img src="../../../assets/images/encoding/video-encoding-with-vapoursynth-and-x265/part3/vs-core-architecture.jpeg" class="img-fluid"></p>
+</section>
+<section id="vapoursynth-script-dosyası" class="level2">
+<h2 class="anchored" data-anchor-id="vapoursynth-script-dosyası">VapourSynth Script Dosyası</h2>
+<p>VapourSynth script dosyaları <code>.vpy</code> uzantısı ile isimlendirilir. Önceden oluşturduğumuz Python sanal ortamında test amaçlı, proje kök dizininde .vpy uzantılı bir dosya oluşturup yerleşik core kütüphanesini bu dosya içine dahil edelim.</p>
+<p>core kütüphanesi konvansiyonel olarak iki farklı şekilde koda eklenebilir. Tercih programcıya aittir.</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> vapoursynth <span class="im">as</span> vs</span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a>core <span class="op">=</span> vs.core</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>Ya da doğrudan:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb2"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> vapoursynth <span class="im">import</span> core</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>Çalıştırdığımızda hata vermediyse sanal ortamımız VapourSynth script’i geliştirmeye tamamen hazır demektir.</p>
+<p>Aslında, adet olduğu üzere burada ekrana “Hello VapourSynth!” basan bir script yazıp çalıştırmamız gerekirdi. “Hello VapourSynth!” script’ini bu yazıda gene yazacağız ancak bu yazının sonunda yazacağız çünkü VapourSynth ile Merhaba yazısını komut satırına değil boş bir klibe yazacağız ve bunun için aşağıdaki konuları da işlememiz gerekiyor.</p>
+</section>
+<section id="core-nesnesi" class="level2">
+<h2 class="anchored" data-anchor-id="core-nesnesi">core Nesnesi</h2>
+<p>core aslında gerçek türü <code>_CoreProxy</code> olan bir singleton proxy nesnesidir. core nesnesi, kendi üzerinden attribute olarak çağrıldıklarında <code>__getattr__</code> ile dinamik olarak döndürülen <code>Plugin</code> türünden <code>core.std</code>, <code>core.resize</code> ve <code>core.text</code> eklenti nesnelerine sahiptir.</p>
+<p><code>core.std.Crop</code> ve <code>core.resize.Bicubic</code> ise <code>Plugin</code> nesnesi üzerinden dinamik olarak üretilen, <code>Function</code> türünden çağrılabilir (callable) filtre nesneleridir.</p>
+<p>Bunları bilmek, VapourSynth script’i yazarken aşağıdaki hatalar meydana geldiğinde hatayı anlamak için önemlidir.</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb3"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> vapoursynth.core <span class="im">import</span> std        <span class="co"># Hata</span></span>
+<span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> vapoursynth.core.std <span class="im">import</span> Crop   <span class="co"># Hata</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>core bir nesne olduğundan elemanlarına (attribute’lerine) nokta operatörüyle erişilmelidir.</p>
+<p>Aşağıdaki ilk VapourSynth script’imiz ile bunu doğrulayabiliriz. Proje klasöründe <code>print_core_attributes_types.vpy</code> isminde bir dosya açalım ve aşağıdaki kodu içine yazalım.</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb4"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> vapoursynth <span class="im">as</span> vs</span>
+<span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb4-3"><a href="#cb4-3" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="bu">type</span>(vs), <span class="bu">type</span>(vs.core), <span class="bu">type</span>(vs.core.std), <span class="bu">type</span>(vs.core.std.Crop), sep<span class="op">=</span><span class="st">'</span><span class="ch">\n</span><span class="st">'</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>Script çalıştırıldığında aşağıdaki çıktıyı döndürecektir.</p>
+<pre class="text"><code>&lt;class 'module'&gt;
+&lt;class 'vapoursynth._CoreProxy'&gt;
+&lt;class 'vapoursynth.Plugin'&gt;
+&lt;class 'vapoursynth.Function'&gt;</code></pre>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>IDE ve .vpy Uzantısı
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>VS Code gibi bir IDE ile ilk kez <code>.vpy</code> dosyasını <code>F5</code> ile çalıştırdığımızda Python eklentisi henüz aktive olmadığından dosya tanınmayabilir ve çalışmayabilir. Uzantıyı geçici olarak <code>.py</code> olarak değiştirip bir Python script’i olarak çalıştırabiliriz. Daha sonra, bir defa başarı ile çalıştıktan sonra uzantı mutlaka yeniden .vpy yapılmalıdır. (ya da komut satırından doğrudan <code>python &lt;dosya_adı&gt;.vpy</code> komutuyla sorunsuz çalışacaktır)</p>
+<p>Kalıcı çözüm için IDE ayarlarında <code>*.vpy</code> uzantısını Python ile ilişkilendirmemiz gerekir ya da .vscode dizini altında settings.json dosyasına aşağıdaki ayarı yazabiliriz:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb6"><pre class="sourceCode json code-with-copy"><code class="sourceCode json"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a><span class="st">"files.associations"</span><span class="er">:</span> <span class="fu">{</span></span>
+<span id="cb6-2"><a href="#cb6-2" aria-hidden="true" tabindex="-1"></a>  <span class="dt">"*.vpy"</span><span class="fu">:</span> <span class="st">"python"</span></span>
+<span id="cb6-3"><a href="#cb6-3" aria-hidden="true" tabindex="-1"></a><span class="fu">}</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+</div>
+<p>Özetle Python tarafında elimizde bir Cython modülü (vapoursynth), onun içinde bir singleton proxy nesnesi (core) ve o nesnenin <code>__getattr__</code> ile C++ çekirdeğine bağladığı dinamik Plugin / Function nesneleri vardır.</p>
+</section>
+<section id="core-içindeki-plugin-kütüphaneleri" class="level2">
+<h2 class="anchored" data-anchor-id="core-içindeki-plugin-kütüphaneleri">core İçindeki Plugin Kütüphaneleri</h2>
+<p>Genel bir fikir vermesi için yerleşik çekirdek VapourSynth kütüphanesi aşağıdakileri içerir.</p>
 <table class="caption-top table">
 <colgroup>
 <col style="width: 33%">
@@ -168,25 +274,41 @@ ul.task-list li input[type="checkbox"] {
 <tr class="odd">
 <td><strong><code>core.text</code></strong></td>
 <td>Görüntü üzerine temel bilgi ve metin yazdırma</td>
-<td><code>Text</code>, <code>FrameNum</code> (kare numarası), <code>ClipInfo</code> (çözünürlük/format bilgisi), <code>FrameProps</code> (kare metaverileri).</td>
+<td><code>Text</code>, <code>FrameNum</code> (kare numarası), <code>ClipInfo</code> (çözünürlük/format bilgisi), <code>FrameProps</code> (kare metadata’ları).</td>
 </tr>
 </tbody>
 </table>
-<p>Yani harici eklenti olmadan yapabileceklerin şunlarla sınırlıdır:</p>
-<ul>
-<li><code>core.std.BlankClip</code> ile sıfırdan sentetik kareler üretip üzerinde piksel matematiği (<code>Expr</code>) veya Python/NumPy (<code>ModifyFrame</code>) ile görsel/test sinyali oluşturmak.</li>
-<li>Bir kez dışarıdan kare geldiğinde, temel kesme, kırpma, birleştirme, yüksek kaliteli ölçekleme, bit derinliği dönüşümü ve basit uzamsal filtrelerin tamamını çekirdek içinde halletmek.</li>
-</ul>
+<p>Buraya kadar yerleşik VapourSynth kütüphanesinin hafif ve modüler olduğunu, bunun karşılığında bu kütüphane ile bir dosya bile açamadığımızı gördük. VapourSynth ile yapılabilecek işlemlerin çok büyük bir bölümü VapourSynth için geliştirilmiş harici plugin’lerle yapılır. VapourSynth bu konuda öncülü AviSynth’in mirasını almış ve bunun üzerine geliştirmiştir. Çok zengin ve güçlü algoritmalardan oluşan ve topluluk tarafından aktif olarak geliştirilen plugin arşivi bulunur.</p>
 </section>
-<section id="harici-eklentiler-.dll.so-nerede-zorunlu-hale-gelir" class="level3">
-<h3 class="anchored" data-anchor-id="harici-eklentiler-.dll.so-nerede-zorunlu-hale-gelir">2. Harici Eklentiler (<code>.dll</code>/<code>.so</code>) Nerede Zorunlu Hale Gelir?</h3>
-<p>Gerçek bir video işleme hattında çekirdeğin sınırına hemen iki noktada ulaşılır:</p>
-<ul>
-<li><strong>Kaynak Okuma (Zorunlu İlk Adım):</strong> <code>.mkv</code>, <code>.mp4</code>, <code>.ts</code>, <code>.mov</code> gibi dosyaları kare hassasiyetiyle (frame-accurate) açmak için en az bir source plugin (<code>lsmas</code>, <code>bestsource</code>, <code>ffms2</code> vb.) şarttır.</li>
-<li><strong>İleri Seviye Görüntü İşleme ve Restorasyon:</strong> Hareket telafili gürültü temizleme (<code>mvtools</code>, <code>BM3D</code>, <code>dfttest</code>), kaliteli deinterlacing (<code>nnedi3</code>, <code>eedi3</code>, <code>QTGMC</code>), debanding (<code>neo_f3kdb</code>), gelişmiş keskinleştirme (<code>CAS</code>), altyazı gömme (<code>subtext</code>) veya yapay zekâ tabanlı büyütme (<code>vs-mlrt</code>) gibi işlemlerin tamamı harici eklentilerle gelir.</li>
-</ul>
-<p>Özetle VapourSynth’i bir <strong>işletim sistemi çekirdeği ve standart kütüphane</strong> gibi düşünebilirsin: Kendi başına kare işleme, ölçekleme, renk uzayı yönetimi ve Python orkestrasyonu için çok güçlü bir temel sunar; ama gerçek bir videoyu içeri almak ve profesyonel restorasyon filtreleri uygulamak için mutlaka harici eklentilerle (<code>vsrepo</code> veya <code>LoadPlugin</code>) genişletilmesi gerekir. Bölüm 3’te VSRepo’ya (ve sonrasında manuel <code>LoadPlugin</code>’e) daha ilk iş olarak geçmemizin temel sebebi de tam olarak budur.</p>
-<p>Bu çekirdek vs.&nbsp;eklenti ayrımını Bölüm 3’ün girişinde kısa bir mimari özet olarak konumlandırmak ister misin?</p>
+<section id="hello-vapoursynth-programı" class="level2">
+<h2 class="anchored" data-anchor-id="hello-vapoursynth-programı">“Hello VapourSynth!” Programı</h2>
+<p>Bilmediğimiz yerleri şimdilik görmezden gelelim. Proje klasöründe hello_vapoursynth.vpy adında bir dosya oluşturup aşağıdaki kodu yazalım.</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb7"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> vapoursynth <span class="im">as</span> vs</span>
+<span id="cb7-2"><a href="#cb7-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb7-3"><a href="#cb7-3" aria-hidden="true" tabindex="-1"></a>core <span class="op">=</span> vs.core</span>
+<span id="cb7-4"><a href="#cb7-4" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb7-5"><a href="#cb7-5" aria-hidden="true" tabindex="-1"></a>clip <span class="op">=</span> core.std.BlankClip(width<span class="op">=</span><span class="dv">640</span>, height<span class="op">=</span><span class="dv">360</span>, <span class="bu">format</span><span class="op">=</span>vs.YUV420P8, length<span class="op">=</span><span class="dv">120</span>, fpsnum<span class="op">=</span><span class="dv">24</span>, fpsden<span class="op">=</span><span class="dv">1</span>)</span>
+<span id="cb7-6"><a href="#cb7-6" aria-hidden="true" tabindex="-1"></a>clip <span class="op">=</span> core.text.Text(clip, text<span class="op">=</span><span class="st">"Hello VapourSynth!"</span>, alignment<span class="op">=</span><span class="dv">5</span>, scale<span class="op">=</span><span class="dv">2</span>)</span>
+<span id="cb7-7"><a href="#cb7-7" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb7-8"><a href="#cb7-8" aria-hidden="true" tabindex="-1"></a>clip.set_output()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>Programı çalıştırmak için sistemimizde vlc, ffmpeg ile kurulan ffplay ya da mpv gibi bir oynatıcının bulunması gerekir. Komut satırından aşağıda kendi oynatıcımıza uyan komutu çalıştıralım.</p>
+<div class="tabset-margin-container"></div><div class="panel-tabset" data-group="player">
+<ul class="nav nav-tabs" role="tablist"><li class="nav-item" role="presentation"><a class="nav-link active" id="tabset-1-1-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-1" role="tab" aria-controls="tabset-1-1" aria-selected="true" href="">ffplay</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-1-2-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-2" role="tab" aria-controls="tabset-1-2" aria-selected="false" href="">vlc</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-1-3-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-3" role="tab" aria-controls="tabset-1-3" aria-selected="false" href="">mpv</a></li></ul>
+<div class="tab-content" data-group="player">
+<div id="tabset-1-1" class="tab-pane active" role="tabpanel" aria-labelledby="tabset-1-1-tab">
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb8"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a><span class="ex">vspipe</span> <span class="at">-c</span> y4m hello_vapoursynth.vpy <span class="at">-</span> <span class="kw">|</span> <span class="ex">ffplay</span> <span class="at">-i</span> <span class="at">-</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+<div id="tabset-1-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-1-2-tab">
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb9"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a><span class="ex">vspipe</span> <span class="at">-c</span> y4m hello_vapoursynth.vpy <span class="at">-</span> <span class="kw">|</span> <span class="st">"C:\Program Files\VideoLAN\VLC\vlc.exe"</span> <span class="at">-</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+<div id="tabset-1-3" class="tab-pane" role="tabpanel" aria-labelledby="tabset-1-3-tab">
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb10"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a><span class="ex">vspipe</span> <span class="at">-c</span> y4m hello_vapoursynth.vpy <span class="at">-</span> <span class="kw">|</span> <span class="ex">mpv</span> <span class="at">-</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+</div>
+</div>
+<p><img src="../../../assets/images/encoding/video-encoding-with-vapoursynth-and-x265/part3/ffplay_hello_vapoursynth.png" class="img-fluid"></p>
+<hr>
+<p>Bölüm 4’te VSRepo ile tanışacağız ve ardından harici plugin’lere giriş yapacağız.</p>
 
 
 </section>

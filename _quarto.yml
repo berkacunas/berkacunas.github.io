@@ -8,6 +8,7 @@ project:
     - "!drafts/**"
     - "!notes/**"
     - "!roadmaps/**"
+    - "!todo/**"
     
 website:
   title: "Berk Acunas"

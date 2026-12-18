@@ -164,7 +164,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   <li><a href="#dosya-versiyon-geçmişi-listeleme" id="toc-dosya-versiyon-geçmişi-listeleme" class="nav-link active" data-scroll-target="#dosya-versiyon-geçmişi-listeleme">Dosya Versiyon Geçmişi Listeleme</a></li>
   <li><a href="#dosyanın-geçmiş-bir-versiyonunun-okunması" id="toc-dosyanın-geçmiş-bir-versiyonunun-okunması" class="nav-link" data-scroll-target="#dosyanın-geçmiş-bir-versiyonunun-okunması">Dosyanın Geçmiş bir Versiyonunun Okunması</a></li>
   <li><a href="#dosyanın-şu-anki-versiyonu-ile-eski-versiyonunu-karşılaştırma" id="toc-dosyanın-şu-anki-versiyonu-ile-eski-versiyonunu-karşılaştırma" class="nav-link" data-scroll-target="#dosyanın-şu-anki-versiyonu-ile-eski-versiyonunu-karşılaştırma">Dosyanın Şu Anki Versiyonu ile Eski Versiyonunu Karşılaştırma</a></li>
-  <li><a href="#dosyayı-önceki-versiyonuna-geri-döndürme" id="toc-dosyayı-önceki-versiyonuna-geri-döndürme" class="nav-link" data-scroll-target="#dosyayı-önceki-versiyonuna-geri-döndürme">Dosyayı Önceki Versiyonuna Geri Döndürme</a>
+  <li><a href="#dosyayı-önceki-versiyona-geri-döndürme" id="toc-dosyayı-önceki-versiyona-geri-döndürme" class="nav-link" data-scroll-target="#dosyayı-önceki-versiyona-geri-döndürme">Dosyayı Önceki Versiyona Geri Döndürme</a>
   <ul class="collapse">
   <li><a href="#son-versiyona-geri-dönme" id="toc-son-versiyona-geri-dönme" class="nav-link" data-scroll-target="#son-versiyona-geri-dönme">Son Versiyona Geri Dönme</a></li>
   </ul></li>
@@ -230,8 +230,8 @@ e4f5g6h Giriş bölümü eklendi
 <p>Örneğin:</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb6"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> diff 63ee9fe src/main.py</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </section>
-<section id="dosyayı-önceki-versiyonuna-geri-döndürme" class="level1">
-<h1>Dosyayı Önceki Versiyonuna Geri Döndürme</h1>
+<section id="dosyayı-önceki-versiyona-geri-döndürme" class="level1">
+<h1>Dosyayı Önceki Versiyona Geri Döndürme</h1>
 <p>Dosyayı commit history’sinden geçmiş bir versiyonuna kalıcı olarak geri döndürmek için o commit’in hash numarası ve <code>git restore</code> komutu kullanılır.</p>
 <p>Sentaksı:</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb7"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> restore <span class="at">--source</span><span class="op">=&lt;</span>hash<span class="op">&gt;</span> <span class="op">&lt;</span>filename<span class="op">&gt;</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
@@ -254,6 +254,8 @@ e4f5g6h Giriş bölümü eklendi
 <h2 class="anchored" data-anchor-id="son-versiyona-geri-dönme">Son Versiyona Geri Dönme</h2>
 <p>Dosya git restore ile eski versiyona geri döndürüldükten sonra henüz commit atılmadan dosya güncel haline tekrar geri döndürülmek istenirse komuta sadece dosyanın ismi girilerek dosya güncel haline geri döndürülebilir.</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb9"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> restore dosya.md</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<hr>
+<p>v1.0</p>
 
 
 </section>

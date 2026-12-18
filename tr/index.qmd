@@ -14,12 +14,12 @@ Yazılım, bilişim, açık kaynak ve amatör astronomi üzerine teknik notlar, 
     * [Bölüm 1: Temeller ve Tarihçe](articles/encoding/video-encoding-with-vapoursynth-and-x265-part1.md) - `14 Aralık 2026`
     * [Bölüm 2: Python Ortamında VapourSynth Kurulumu](articles/encoding/video-encoding-with-vapoursynth-and-x265-part2.md) - `17 Aralık 2026`
 
-<img src="/assets/icons/landmark.png" width="18" style="vertical-align: middle; padding-bottom: 3px;" alt=""> **Arşivden (2005)**
+<img src="/assets/icons/landmark.png" width="18" style="vertical-align: middle; padding-bottom: 4px;" alt=""> **Arşivden (2005)**
 
 * [Lambert’ın DVD’den DivX’e Encoding Rehberi](articles/encoding/lambert-s-dvd-to-divx-encoding-guide.md) - *Erken dönem MPEG-4 kodlama iş akışlarına dair tarihsel kaynak.* `14 Kasım 2026`
 * [Doom9tr İçin AviSynth Denoiser Analizi](articles/encoding/avisynth-denoiser-analysis-for-doom9tr.md) - *Eski AviSynth eklentileriyle film grenini ve kaynak gürültüsünü ele alan 2005 tarihli bir çalışma.* `15 Kasım 2026`
 
-### Versiyon Kontrolü
+### <img src="/assets/icons/git-compare-arrows.png" width="22" style="vertical-align: middle; padding-bottom: 4px;" alt=""> Versiyon Kontrolü
 * [Git ile Dosya Versiyon Yönetimi](articles/versioning/git-file-versioning-management.md) - *Git ile dosya versiyonunu geri/ileri sarma üzerine bir rehber.* `18 Aralık 2026`
 
 

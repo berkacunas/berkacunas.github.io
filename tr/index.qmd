@@ -20,7 +20,7 @@ Yazılım, bilişim, açık kaynak ve amatör astronomi üzerine teknik notlar, 
 * [Doom9tr İçin AviSynth Denoiser Analizi](articles/encoding/avisynth-denoiser-analysis-for-doom9tr.md) - *Eski AviSynth eklentileriyle film grenini ve kaynak gürültüsünü ele alan 2005 tarihli bir çalışma.* `15 Kasım 2026`
 
 ### Versiyon Kontrolü
-* [Git ile Dosya Versiyon Yönetimi](articles/versioning/git-file-versioning-management.md) - *Git ile dosya versiyon yönetimi üzerine bir rehber.* `18 Aralık 2026`
+* [Git ile Dosya Versiyon Yönetimi](articles/versioning/git-file-versioning-management.md) - *Git ile dosya versiyonunu geri/ileri sarma üzerine bir rehber.* `18 Aralık 2026`
 
 
 ## <img src="/assets/icons/notebook-pen.png" width="24" style="vertical-align: middle; padding-bottom: 3px;" alt=""> Hazırlanan İçerikler

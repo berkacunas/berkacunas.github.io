@@ -163,7 +163,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   <ul>
   <li><a href="#core-kütüphanesi" id="toc-core-kütüphanesi" class="nav-link active" data-scroll-target="#core-kütüphanesi">core Kütüphanesi</a></li>
   <li><a href="#vapoursynth-script-dosyası" id="toc-vapoursynth-script-dosyası" class="nav-link" data-scroll-target="#vapoursynth-script-dosyası">VapourSynth Script Dosyası</a></li>
-  <li><a href="#core-nesnesi" id="toc-core-nesnesi" class="nav-link" data-scroll-target="#core-nesnesi">core Nesnesi</a></li>
+  <li><a href="#programcı-bakış-açısı-ile-çekirdek-kütüphane-tasarımı-ve-core-nesnesi" id="toc-programcı-bakış-açısı-ile-çekirdek-kütüphane-tasarımı-ve-core-nesnesi" class="nav-link" data-scroll-target="#programcı-bakış-açısı-ile-çekirdek-kütüphane-tasarımı-ve-core-nesnesi">Programcı Bakış Açısı ile Çekirdek Kütüphane Tasarımı ve core Nesnesi</a></li>
   <li><a href="#core-içindeki-plugin-kütüphaneleri" id="toc-core-içindeki-plugin-kütüphaneleri" class="nav-link" data-scroll-target="#core-içindeki-plugin-kütüphaneleri">core İçindeki Plugin Kütüphaneleri</a></li>
   <li><a href="#hello-vapoursynth-programı" id="toc-hello-vapoursynth-programı" class="nav-link" data-scroll-target="#hello-vapoursynth-programı">“Hello VapourSynth!” Programı</a></li>
   </ul>
@@ -208,8 +208,8 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <p>Çalıştırdığımızda hata vermediyse sanal ortamımız VapourSynth script’i geliştirmeye tamamen hazır demektir.</p>
 <p>Aslında, adet olduğu üzere burada ekrana “Hello VapourSynth!” basan bir script yazıp çalıştırmamız gerekirdi. “Hello VapourSynth!” script’ini bu yazıda gene yazacağız ancak bu yazının sonunda yazacağız çünkü VapourSynth ile Merhaba yazısını komut satırına değil boş bir klibe yazacağız ve bunun için aşağıdaki konuları da işlememiz gerekiyor.</p>
 </section>
-<section id="core-nesnesi" class="level2">
-<h2 class="anchored" data-anchor-id="core-nesnesi">core Nesnesi</h2>
+<section id="programcı-bakış-açısı-ile-çekirdek-kütüphane-tasarımı-ve-core-nesnesi" class="level2">
+<h2 class="anchored" data-anchor-id="programcı-bakış-açısı-ile-çekirdek-kütüphane-tasarımı-ve-core-nesnesi">Programcı Bakış Açısı ile Çekirdek Kütüphane Tasarımı ve core Nesnesi</h2>
 <p>core aslında gerçek türü <code>_CoreProxy</code> olan bir singleton proxy nesnesidir. core nesnesi, kendi üzerinden attribute olarak çağrıldıklarında <code>__getattr__</code> ile dinamik olarak döndürülen <code>Plugin</code> türünden <code>core.std</code>, <code>core.resize</code> ve <code>core.text</code> eklenti nesnelerine sahiptir.</p>
 <p><code>core.std.Crop</code> ve <code>core.resize.Bicubic</code> ise <code>Plugin</code> nesnesi üzerinden dinamik olarak üretilen, <code>Function</code> türünden çağrılabilir (callable) filtre nesneleridir.</p>
 <p>Bunları bilmek, VapourSynth script’i yazarken aşağıdaki hatalar meydana geldiğinde hatayı anlamak için önemlidir.</p>
@@ -231,7 +231,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <i class="callout-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Note</span>IDE ve .vpy Uzantısı
+<span class="screen-reader-only">Note</span>VSCode IDE ve .vpy Uzantısı
 </div>
 </div>
 <div class="callout-body-container callout-body">
@@ -282,7 +282,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </section>
 <section id="hello-vapoursynth-programı" class="level2">
 <h2 class="anchored" data-anchor-id="hello-vapoursynth-programı">“Hello VapourSynth!” Programı</h2>
-<p>Bilmediğimiz yerleri şimdilik görmezden gelelim. Proje klasöründe hello_vapoursynth.vpy adında bir dosya oluşturup aşağıdaki kodu yazalım.</p>
+<p>Bilmediğimiz yerleri şimdilik görmezden gelebiliriz. Proje klasöründe hello_vapoursynth.vpy adında bir dosya oluşturup aşağıdaki kodu yazalım.</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb7"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> vapoursynth <span class="im">as</span> vs</span>
 <span id="cb7-2"><a href="#cb7-2" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb7-3"><a href="#cb7-3" aria-hidden="true" tabindex="-1"></a>core <span class="op">=</span> vs.core</span>
@@ -309,6 +309,8 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <p><img src="../../../assets/images/encoding/video-encoding-with-vapoursynth-and-x265/part3/ffplay_hello_vapoursynth.png" class="img-fluid"></p>
 <hr>
 <p>Bölüm 4’te VSRepo ile tanışacağız ve ardından harici plugin’lere giriş yapacağız.</p>
+<hr>
+<p>v1.0</p>
 
 
 </section>

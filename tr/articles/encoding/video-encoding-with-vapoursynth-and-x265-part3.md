@@ -38,7 +38,7 @@ from vapoursynth import core
 
 Aslında, adet olduğu üzere burada ekrana "Hello VapourSynth!" basan bir script yazıp çalıştırmamız gerekirdi. "Hello VapourSynth!" script'ini bu yazıda gene yazacağız ancak bu yazının sonunda yazacağız çünkü VapourSynth ile Merhaba yazısını komut satırına değil boş bir klibe yazacağız ve bunun için aşağıdaki konuları da işlememiz gerekiyor.
 
-## core Nesnesi
+## Programcı Bakış Açısı ile Çekirdek Kütüphane Tasarımı ve core Nesnesi
 core aslında gerçek türü `_CoreProxy` olan bir singleton proxy nesnesidir. core nesnesi, kendi üzerinden attribute olarak çağrıldıklarında `__getattr__` ile dinamik olarak döndürülen `Plugin` türünden `core.std`, `core.resize` ve `core.text` eklenti nesnelerine sahiptir.
 
 `core.std.Crop` ve `core.resize.Bicubic` ise `Plugin` nesnesi üzerinden dinamik olarak üretilen, `Function` türünden çağrılabilir (callable) filtre nesneleridir.
@@ -69,7 +69,7 @@ Script çalıştırıldığında aşağıdaki çıktıyı döndürecektir.
 <class 'vapoursynth.Function'>
 ```
 
-::: {.callout-note title="IDE ve .vpy Uzantısı"}
+::: {.callout-note title="VSCode IDE ve .vpy Uzantısı"}
 VS Code gibi bir IDE ile ilk kez `.vpy` dosyasını `F5` ile çalıştırdığımızda Python eklentisi henüz aktive olmadığından dosya tanınmayabilir ve çalışmayabilir. Uzantıyı geçici olarak `.py` olarak değiştirip bir Python script'i olarak çalıştırabiliriz. Daha sonra, bir defa başarı ile çalıştıktan sonra uzantı mutlaka yeniden .vpy yapılmalıdır. (ya da komut satırından doğrudan `python <dosya_adı>.vpy` komutuyla sorunsuz çalışacaktır)
 
 Kalıcı çözüm için IDE ayarlarında `*.vpy` uzantısını Python ile ilişkilendirmemiz gerekir ya da .vscode dizini altında settings.json dosyasına aşağıdaki ayarı yazabiliriz:
@@ -96,7 +96,7 @@ Buraya kadar yerleşik VapourSynth kütüphanesinin hafif ve modüler olduğunu,
 
 ## "Hello VapourSynth!" Programı
 
-Bilmediğimiz yerleri şimdilik görmezden gelelim. Proje klasöründe hello_vapoursynth.vpy adında bir dosya oluşturup aşağıdaki kodu yazalım.
+Bilmediğimiz yerleri şimdilik görmezden gelebiliriz. Proje klasöründe hello_vapoursynth.vpy adında bir dosya oluşturup aşağıdaki kodu yazalım.
 
 ```python
 import vapoursynth as vs
@@ -133,3 +133,7 @@ vspipe -c y4m hello_vapoursynth.vpy - | mpv -
 ---
 
 Bölüm 4'te VSRepo ile tanışacağız ve ardından harici plugin'lere giriş yapacağız.
+
+---
+
+v1.0

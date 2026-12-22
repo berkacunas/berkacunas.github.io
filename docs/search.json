@@ -2,16 +2,37 @@
   {
     "objectID": "tr/articles/versioning/git-file-versioning-management.html",
     "href": "tr/articles/versioning/git-file-versioning-management.html",
-    "title": "Git Dosya Geçmişi Yönetimi: Log, Diff ve Restore Komutları",
+    "title": "Git Dosya Geçmişi Yönetimi: Log, Show, Diff ve Restore Komutları",
     "section": "",
-    "text": "Git ile versiyonlanmış bir dosyanın tüm versiyonlarının listelenmesi için aşağıdaki komut kullanılır.\ngit log --oneline &lt;filename&gt;\nÖrnek çıktısı:\na1b2c3d (HEAD -&gt; main) Yazım hataları düzeltildi\ne4f5g6h Giriş bölümü eklendi\n9i8u7y6 İlk taslak\nÇıktıda sol sıradaki değerler o commit’in hash numarasıdır ve dosyanın geçmiş versiyonlarına erişmek için o commit’in hash numarası kullanılır. Geri dönmek istediğimiz versiyonun hash numarasını bir kenara not alalım."
+    "text": "Git ile versiyonlanmış bir dosyanın tüm versiyonlarının listelenmesi için aşağıdaki komut kullanılır.\ngit log --oneline &lt;dosya_yolu&gt;\nÖrnek çıktısı:\na1b2c3d (HEAD -&gt; main) Yazım hataları düzeltildi\ne4f5a6b Giriş bölümü eklendi\n9c8d7e6 İlk taslak\nÇıktıda sol sıradaki değerler o commit’in hash numarasıdır ve dosyanın geçmiş versiyonlarına erişmek için o commit’in hash numarası kullanılır. Geri dönmek istediğimiz versiyonun hash numarasını bir kenara not alalım."
   },
   {
-    "objectID": "tr/articles/versioning/git-file-versioning-management.html#son-versiyona-geri-dönme",
-    "href": "tr/articles/versioning/git-file-versioning-management.html#son-versiyona-geri-dönme",
-    "title": "Git Dosya Geçmişi Yönetimi: Log, Diff ve Restore Komutları",
-    "section": "Son Versiyona Geri Dönme",
-    "text": "Son Versiyona Geri Dönme\nDosya git restore ile eski versiyona geri döndürüldükten sonra henüz commit atılmadan dosya güncel haline tekrar geri döndürülmek istenirse komuta sadece dosyanın ismi girilerek dosya güncel haline geri döndürülebilir.\ngit restore dosya.md\n\nv1.0"
+    "objectID": "tr/articles/versioning/git-file-versioning-management.html#dosya-versiyon-geçmişi-listeleme",
+    "href": "tr/articles/versioning/git-file-versioning-management.html#dosya-versiyon-geçmişi-listeleme",
+    "title": "Git Dosya Geçmişi Yönetimi: Log, Show, Diff ve Restore Komutları",
+    "section": "",
+    "text": "Git ile versiyonlanmış bir dosyanın tüm versiyonlarının listelenmesi için aşağıdaki komut kullanılır.\ngit log --oneline &lt;dosya_yolu&gt;\nÖrnek çıktısı:\na1b2c3d (HEAD -&gt; main) Yazım hataları düzeltildi\ne4f5a6b Giriş bölümü eklendi\n9c8d7e6 İlk taslak\nÇıktıda sol sıradaki değerler o commit’in hash numarasıdır ve dosyanın geçmiş versiyonlarına erişmek için o commit’in hash numarası kullanılır. Geri dönmek istediğimiz versiyonun hash numarasını bir kenara not alalım."
+  },
+  {
+    "objectID": "tr/articles/versioning/git-file-versioning-management.html#dosyanın-geçmiş-bir-versiyonunun-okunması",
+    "href": "tr/articles/versioning/git-file-versioning-management.html#dosyanın-geçmiş-bir-versiyonunun-okunması",
+    "title": "Git Dosya Geçmişi Yönetimi: Log, Show, Diff ve Restore Komutları",
+    "section": "Dosyanın Geçmiş Bir Versiyonunun Okunması",
+    "text": "Dosyanın Geçmiş Bir Versiyonunun Okunması\nDosyanın önceden commit’lenmiş geçmiş bir versiyonunu değiştirmeden komut satırı üzerinde okumak için git show komutu kullanılır. Geçmiş versiyona o commit’in hash numarası ile erişilir. Sentaksı aşağıdaki gibidir:\ngit show &lt;commit_hash&gt;:&lt;dosya_yolu&gt;\nÖrneğin:\ngit show e4f5a6b:src/main.py"
+  },
+  {
+    "objectID": "tr/articles/versioning/git-file-versioning-management.html#dosyanın-şu-anki-versiyonu-ile-eski-versiyonunu-karşılaştırma",
+    "href": "tr/articles/versioning/git-file-versioning-management.html#dosyanın-şu-anki-versiyonu-ile-eski-versiyonunu-karşılaştırma",
+    "title": "Git Dosya Geçmişi Yönetimi: Log, Show, Diff ve Restore Komutları",
+    "section": "Dosyanın Şu Anki Versiyonu ile Eski Versiyonunu Karşılaştırma",
+    "text": "Dosyanın Şu Anki Versiyonu ile Eski Versiyonunu Karşılaştırma\nDosyanın şu anki halini eski versiyonu ile karşılaştırmak için git diff komutu kullanılır. git diff komutuna argüman olarak dosyanın eski versiyonuna ait hash numarası ve dosya yolu geçilir.\ngit diff &lt;commit_hash&gt; &lt;dosya_yolu&gt;\nÖrneğin:\ngit diff e4f5a6b src/main.py"
+  },
+  {
+    "objectID": "tr/articles/versioning/git-file-versioning-management.html#dosyayı-önceki-versiyona-geri-döndürme",
+    "href": "tr/articles/versioning/git-file-versioning-management.html#dosyayı-önceki-versiyona-geri-döndürme",
+    "title": "Git Dosya Geçmişi Yönetimi: Log, Show, Diff ve Restore Komutları",
+    "section": "Dosyayı Önceki Versiyona Geri Döndürme",
+    "text": "Dosyayı Önceki Versiyona Geri Döndürme\nDosyayı commit history’sinden geçmiş bir versiyonuna geri döndürmek için o commit’in hash numarası ve git restore komutu kullanılır.\nSentaksı:\ngit restore --source=&lt;commit_hash&gt; &lt;dosya_yolu&gt;\nÖrneğin:\ngit restore --source=e4f5a6b src/main.py\n\n\n\n\n\n\nNotegit restore ve commit\n\n\n\ngit restore, çalışma dizinindeki (working tree) kopyayı güncelleyerek dosya içeriğini önceki versiyona geri döndürür. Yeni bir commit atmaz. Değişikliğin kalıcı olması için git add ve git commit gerekir.\n\n\n\nSon Versiyona Geri Dönme\ngit restore ile dosya istenen eski bir versiyonuna geri döndürüldükten sonra henüz commit atılmadan güncel versiyonuna geri alınmak istenirse git restore komutuna sadece dosya yolunun parametre olarak geçilmesi yeterlidir.\ngit restore src/main.py"
   },
   {
     "objectID": "tr/articles/encoding/video-encoding-with-vapoursynth-and-x265-part2.html#python-ile-sanal-ortam-kurulumu",

@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>Git Dosya Geçmişi Yönetimi: Log, Diff ve Restore Komutları – Berk Acunas</title>
+<title>Git Dosya Geçmişi Yönetimi: Log, Show, Diff ve Restore Komutları – Berk Acunas</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -109,12 +109,11 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
     "search-label": "Search"
   }
 }</script>
-</head><body class="nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a># <meta property="og:image" content="https://berkacunas.github.io/assets/images/encoding/video-encoding-with-vapoursynth-and-x265/part3/cover-of-vsrepo.jpeg">
 
 
+</head>
 
-
-
+<body class="nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
@@ -162,7 +161,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
    
   <ul>
   <li><a href="#dosya-versiyon-geçmişi-listeleme" id="toc-dosya-versiyon-geçmişi-listeleme" class="nav-link active" data-scroll-target="#dosya-versiyon-geçmişi-listeleme">Dosya Versiyon Geçmişi Listeleme</a></li>
-  <li><a href="#dosyanın-geçmiş-bir-versiyonunun-okunması" id="toc-dosyanın-geçmiş-bir-versiyonunun-okunması" class="nav-link" data-scroll-target="#dosyanın-geçmiş-bir-versiyonunun-okunması">Dosyanın Geçmiş bir Versiyonunun Okunması</a></li>
+  <li><a href="#dosyanın-geçmiş-bir-versiyonunun-okunması" id="toc-dosyanın-geçmiş-bir-versiyonunun-okunması" class="nav-link" data-scroll-target="#dosyanın-geçmiş-bir-versiyonunun-okunması">Dosyanın Geçmiş Bir Versiyonunun Okunması</a></li>
   <li><a href="#dosyanın-şu-anki-versiyonu-ile-eski-versiyonunu-karşılaştırma" id="toc-dosyanın-şu-anki-versiyonu-ile-eski-versiyonunu-karşılaştırma" class="nav-link" data-scroll-target="#dosyanın-şu-anki-versiyonu-ile-eski-versiyonunu-karşılaştırma">Dosyanın Şu Anki Versiyonu ile Eski Versiyonunu Karşılaştırma</a></li>
   <li><a href="#dosyayı-önceki-versiyona-geri-döndürme" id="toc-dosyayı-önceki-versiyona-geri-döndürme" class="nav-link" data-scroll-target="#dosyayı-önceki-versiyona-geri-döndürme">Dosyayı Önceki Versiyona Geri Döndürme</a>
   <ul class="collapse">
@@ -176,7 +175,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title">Git Dosya Geçmişi Yönetimi: Log, Diff ve Restore Komutları</h1>
+<h1 class="title">Git Dosya Geçmişi Yönetimi: Log, Show, Diff ve Restore Komutları</h1>
 </div>
 
 
@@ -193,50 +192,37 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </header>
 
 
-<section id="dosya-versiyon-geçmişi-listeleme" class="level1">
-<h1>Dosya Versiyon Geçmişi Listeleme</h1>
+<section id="dosya-versiyon-geçmişi-listeleme" class="level2">
+<h2 class="anchored" data-anchor-id="dosya-versiyon-geçmişi-listeleme">Dosya Versiyon Geçmişi Listeleme</h2>
 <p>Git ile versiyonlanmış bir dosyanın tüm versiyonlarının listelenmesi için aşağıdaki komut kullanılır.</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> log <span class="at">--oneline</span> <span class="op">&lt;</span>filename<span class="op">&gt;</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> log <span class="at">--oneline</span> <span class="op">&lt;</span>dosya_yolu<span class="op">&gt;</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <p>Örnek çıktısı:</p>
 <pre class="text"><code>a1b2c3d (HEAD -&gt; main) Yazım hataları düzeltildi
-e4f5g6h Giriş bölümü eklendi
-9i8u7y6 İlk taslak</code></pre>
+e4f5a6b Giriş bölümü eklendi
+9c8d7e6 İlk taslak</code></pre>
 <p>Çıktıda sol sıradaki değerler o commit’in hash numarasıdır ve dosyanın geçmiş versiyonlarına erişmek için o commit’in hash numarası kullanılır. Geri dönmek istediğimiz versiyonun hash numarasını bir kenara not alalım.</p>
 </section>
-<section id="dosyanın-geçmiş-bir-versiyonunun-okunması" class="level1">
-<h1>Dosyanın Geçmiş bir Versiyonunun Okunması</h1>
-<p>Çalışma dizininde bulunan dosyanın önceden commit’lenmiş geçmiş bir versiyonunu değiştirmeden komut satırı üzerinde okumak için <code>git show</code> komutu kullanılır. Geçmiş versiyona o commit’in hash numarası ile erişilir. Bulunulan dizin <code>./</code> sentaksıyla komutta gösterilmelidir Sentaksı aşağıdaki gibidir:</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb3"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> show <span class="op">&lt;</span>commit_hash<span class="op">&gt;</span>:./<span class="op">&lt;</span>filename<span class="op">&gt;</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<section id="dosyanın-geçmiş-bir-versiyonunun-okunması" class="level2">
+<h2 class="anchored" data-anchor-id="dosyanın-geçmiş-bir-versiyonunun-okunması">Dosyanın Geçmiş Bir Versiyonunun Okunması</h2>
+<p>Dosyanın önceden commit’lenmiş geçmiş bir versiyonunu değiştirmeden komut satırı üzerinde okumak için <code>git show</code> komutu kullanılır. Geçmiş versiyona o commit’in hash numarası ile erişilir. Sentaksı aşağıdaki gibidir:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb3"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> show <span class="op">&lt;</span>commit_hash<span class="op">&gt;</span>:<span class="op">&lt;</span>dosya_yolu<span class="op">&gt;</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <p>Örneğin:</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb4"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> show f21b051:./README.md</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<div class="callout callout-style-default callout-note callout-titled">
-<div class="callout-header d-flex align-content-center">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Note</span>git show ve Çalışılan Dizin (Current Working Dir)
-</div>
-</div>
-<div class="callout-body-container callout-body">
-<p>git show komutu yalnızca çalışılan dizindeki dosyalar üzerinde kullanılabilir. Yol ifadesi (path) girildiğinde hata verir.</p>
-</div>
-</div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb4"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> show e4f5a6b:src/main.py</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </section>
-<section id="dosyanın-şu-anki-versiyonu-ile-eski-versiyonunu-karşılaştırma" class="level1">
-<h1>Dosyanın Şu Anki Versiyonu ile Eski Versiyonunu Karşılaştırma</h1>
-<p>Dosyanın şu anki halini eski versiyonu ile karşılaştırmak için <code>git diff</code> komutu kullanılır. git diff komutuna argüman olarak dosyanın eski versiyonuna ait hash numarası ve dosyanın ismi geçilir. Çalışılan dizinde bulunma zorunluluğu bulunmaz.</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb5"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> diff <span class="op">&lt;</span>dosya_geçmiş_versiyon_hash<span class="op">&gt;</span> <span class="op">&lt;</span>filename<span class="op">&gt;</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<section id="dosyanın-şu-anki-versiyonu-ile-eski-versiyonunu-karşılaştırma" class="level2">
+<h2 class="anchored" data-anchor-id="dosyanın-şu-anki-versiyonu-ile-eski-versiyonunu-karşılaştırma">Dosyanın Şu Anki Versiyonu ile Eski Versiyonunu Karşılaştırma</h2>
+<p>Dosyanın şu anki halini eski versiyonu ile karşılaştırmak için <code>git diff</code> komutu kullanılır. <code>git diff</code> komutuna argüman olarak dosyanın eski versiyonuna ait hash numarası ve dosya yolu geçilir.</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb5"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> diff <span class="op">&lt;</span>commit_hash<span class="op">&gt;</span> <span class="op">&lt;</span>dosya_yolu<span class="op">&gt;</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <p>Örneğin:</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb6"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> diff 63ee9fe src/main.py</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb6"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> diff e4f5a6b src/main.py</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </section>
-<section id="dosyayı-önceki-versiyona-geri-döndürme" class="level1">
-<h1>Dosyayı Önceki Versiyona Geri Döndürme</h1>
-<p>Dosyayı commit history’sinden geçmiş bir versiyonuna kalıcı olarak geri döndürmek için o commit’in hash numarası ve <code>git restore</code> komutu kullanılır.</p>
+<section id="dosyayı-önceki-versiyona-geri-döndürme" class="level2">
+<h2 class="anchored" data-anchor-id="dosyayı-önceki-versiyona-geri-döndürme">Dosyayı Önceki Versiyona Geri Döndürme</h2>
+<p>Dosyayı commit history’sinden geçmiş bir versiyonuna geri döndürmek için o commit’in hash numarası ve <code>git restore</code> komutu kullanılır.</p>
 <p>Sentaksı:</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb7"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> restore <span class="at">--source</span><span class="op">=&lt;</span>hash<span class="op">&gt;</span> <span class="op">&lt;</span>filename<span class="op">&gt;</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb7"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> restore <span class="at">--source</span><span class="op">=&lt;</span>commit_hash<span class="op">&gt;</span> <span class="op">&lt;</span>dosya_yolu<span class="op">&gt;</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <p>Örneğin:</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb8"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> restore <span class="at">--source</span><span class="op">=</span>63ee9fe src/MainWindow.py</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb8"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> restore <span class="at">--source</span><span class="op">=</span>e4f5a6b src/main.py</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="callout callout-style-default callout-note callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
@@ -247,15 +233,13 @@ e4f5g6h Giriş bölümü eklendi
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>git restore dosya içeriğini önceki versiyona geri döndürür. Otomatik olarak yeni bir commit atmaz.</p>
+<p><code>git restore</code>, çalışma dizinindeki (working tree) kopyayı güncelleyerek dosya içeriğini önceki versiyona geri döndürür. Yeni bir commit atmaz. Değişikliğin kalıcı olması için <code>git add</code> ve <code>git commit</code> gerekir.</p>
 </div>
 </div>
-<section id="son-versiyona-geri-dönme" class="level2">
-<h2 class="anchored" data-anchor-id="son-versiyona-geri-dönme">Son Versiyona Geri Dönme</h2>
-<p>Dosya git restore ile eski versiyona geri döndürüldükten sonra henüz commit atılmadan dosya güncel haline tekrar geri döndürülmek istenirse komuta sadece dosyanın ismi girilerek dosya güncel haline geri döndürülebilir.</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb9"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> restore dosya.md</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<hr>
-<p>v1.0</p>
+<section id="son-versiyona-geri-dönme" class="level3">
+<h3 class="anchored" data-anchor-id="son-versiyona-geri-dönme">Son Versiyona Geri Dönme</h3>
+<p><code>git restore</code> ile dosya istenen eski bir versiyonuna geri döndürüldükten sonra henüz commit atılmadan güncel versiyonuna geri alınmak istenirse <code>git restore</code> komutuna sadece dosya yolunun parametre olarak geçilmesi yeterlidir.</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb9"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> restore src/main.py</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 
 
 </section>

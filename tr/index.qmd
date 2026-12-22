@@ -32,6 +32,7 @@ Yazılım, bilişim, açık kaynak ve amatör astronomi üzerine teknik notlar, 
 *  **Modern Encoding:** Yüksek kaliteli HEVC/x265 kodlama iş akışları.
 *  **Ses Kodlama:** qaac ile AAC-LC ve HE-AACv2 ses kodlama.
 *  **Linux Sistem Yönetimi:** Dosya Erişim İzinleri.
+*  **WinUAE Amiga Emülatörü Kurulumu:** Sıfırdan WinUAE Kurulum Rehberi.
 
 *Ayrıntılı dokümantasyon ve proje kaynak kodları yakında burada yayınlanacak.* 
 

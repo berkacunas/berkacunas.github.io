@@ -9,8 +9,30 @@ format:
       - text: |
           <meta property="og:image" content="https://berkacunas.github.io/assets/images/encoding/video-encoding-with-vapoursynth-and-x265/part3/cover-of-vsrepo.jpeg">
 ---
+## Eklentiler
+VapourSynth eklentileri, bilinçli olarak vs.core çekirdeğinin dışında bıraktığı video okuma, video restorasyon ve ileri seviye görüntü işleme algoritmalarını içeren modüler bileşenlerdir. `Doğal (native)` eklentiler ve `Python Script Paketleri` olarak ikiye ayrılırlar.
 
-# VSRepo Nedir?
+1. Doğal (Native) Eklentiler
+Bu eklentiler C, C++, Rust ya da Zig ile yazılıp derlenmiş (`.dll / .so` uzantılı) dinamik kütüphanelerdir. Çekirdekle doğrudan VaporSynth C API'si üzerinden iletişim kurarlar. Yüklendiklerinde `core.<namespace>` altında (örneğin `core.lsmas`, `core.bm3d` gibi) yer alırlar.
+
+2. Python Script Paketleri
+Tek bir iş yapmazlar. Karmaşık iş akışlarını, birden fazla native eklenti ve çekirdek fonksiyonunu kullanılarak sarmalayıp tek bir fonksiyon ile arayüzünü sunan Python script kütüphaneleridir.
+
+
+
+
+Kendi başlarına piksel işlemezler; birden fazla yerel eklentiyi ve çekirdek fonksiyonunu bir araya getirip karmaşık iş akışlarını tek fonksiyona indirgeyen üst seviye Python kütüphaneleridir. Örneğin tek satırda çağrılan QTGMC veya SMDegrain arka planda mvtools, nnedi3, fmtconv gibi onlarca yerel eklentiyi koordine eder.
+
+    Klasik paketler: havsfunc (AviSynth efsanelerinin portları), mvsfunc.
+
+    Modern ekosistem (JET — Jaded Encoding Thaumaturgy): vstools, vsdenoise, vsdeband, vsdehalo, vsmasktools, vsscale gibi daha sıkı tiplenmiş ve aktif geliştirilen modüler paketler.
+
+
+
+VapourSynth eklentileri, çekirdeğin (vs.core) bilinçli olarak dışarıda bıraktığı video okuma, restorasyon ve ileri seviye görüntü işleme yeteneklerini sisteme kazandıran modüler bileşenlerdir. Ekosistem tek tip değildir; teknik olarak iki farklı katmandan oluşur.
+
+
+## VSRepo Nedir?
 VSRepo, VapourSynth eklentilerini (.dll / binary plugin'ler) ve yardımcı Python script'lerini tek komutla indirip kurmaya, güncellemeye ve bağımlılıklarını yönetmeye yarayan resmi, durumsuz (stateless) bir paket yöneticisi ve paket deposudur. VapourSynth'in yaratıcısı Fredrik Mellbin (Myrsloik) tarafından tasarlanıp geliştirilmiştir. İlk olarak 11 Temmuz 2018'de Doom9 forumunda [VSRepo - the official easy plugin manager](https://forum.doom9.org/showthread.php?p=1846537) başlığıyla topluluğa sunulmuş, 22 Temmuz 2018'de resmi VapourSynth blogunda [VSRepo - A simple package repository for VapourSynth](https://www.vapoursynth.com/2018/07/22/vsrepo-a-simple-package-repository-for-vapoursynth) yazısıyla duyurulmuştur.
 
 AviSynth döneminden miras kalan en büyük problem, eklenti kurulumunun tamamen manuel ve dağınık olmasıydı. VSRepo; 

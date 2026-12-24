@@ -1,71 +1,100 @@
 ---
-title: "VapourSynth ve x265 ile Video Encoding - Bölüm 4: VapourSynth Eklentilerine Giriş"
+title: "VapourSynth ve x265 ile Video Encoding - Bölüm 4: VapourSynth Eklentilerinin Tarihçesi"
 owner: "Berk Acunas"
 version: "1.0"
 created-on: "2026-12-15"
-last-edited: "2026-12-23"
+last-edited: "2026-12-24"
 format:
   html:
     include-in-header:
       - text: |
-          <meta property="og:image" content="https://berkacunas.github.io/assets/images/encoding/video-encoding-with-vapoursynth-and-x265/part3/cover-of-vsrepo.jpeg">
+          <meta property="og:image" content="https://berkacunas.github.io/assets/images/encoding/video-encoding-with-vapoursynth-and-x265/part4/cover-of-history-of-vsplugins.jpeg">
 ---
-## Eklentiler
-VapourSynth eklentilerinin, bilinçli olarak vs.core çekirdeğinin dışında bırakıldıklarını bir önceki bölümde işlemiştik. Artık bu eklentilere giriş yapabiliriz. vs.core kütüphanesi modüler ve hafif kalması için kendi içine dahil etmediği; video okuma, restorasyon ve ileri seviye görüntü işleme gibi işlemler, VapourSynth topluluğu tarafından aktif olarak geliştirilen işte bu eklentiler ile yapılır. Eklentiler, `Doğal (native)` eklentiler ve `Python Script Paketleri` olarak ikiye ayrılırlar.
+Video okuma, restorasyon, denoising, filtering ve ileri seviye görüntü işleme gibi işlemler için VapourSynth topluluğu tarafından aktif olarak geliştirilen eklentiler kullanılır. Eklentiler, **doğal (`native`) eklentiler** ve **Python script paketleri** olarak iki ana gruba ayrılır.
 
 ### 1. Doğal (Native) Eklentiler
-Bu eklentiler C, C++, Rust ya da Zig ile yazılıp derlenmiş (`.dll / .so` uzantılı) dinamik kütüphanelerden oluşur. `vs.core` ile doğrudan VaporSynth C API'si üzerinden konuşurlar. Koda eklendiklerinde `core.<namespace>` altında bulunurlar. (örneğin `core.lsmas`, `core.bm3d` gibi) 
+Bu eklentiler C, C++, Rust ya da Zig dilleri ile yazılıp derlenmiş (`.dll / .so` uzantılı) dinamik kütüphane dosyalarından oluşur. `vs.core` ile doğrudan VapourSynth C API'si üzerinden konuşurlar. Koda eklendiklerinde `core.<namespace>` altına kendilerini kaydederler ve bu şekilde erişilirler (örneğin `core.lsmas`, `core.bm3d`).
 
 ### 2. Python Script Paketleri
-Bu paketler native eklentiler gibi tek bir iş yapmazlar. Onun yerine; karmaşık iş akışlarını, farklı eklentiler ve çekirdek fonksiyonları kullanarak sarmalayıp kullanıcıya üst-seviye Python fonksiyonları sunan Python script kütüphaneleridir. Örneğin, `QTGMC` ya da `SMDegrain`; arka planda `mvtools`, `nnedi3`, `fmtconv` gibi bir çok `native` eklentiyi kullanır. Script paketleri, klasik ve modern paketler olmak üzere tasarımlarına göre ikiye ayrılır:
+Bu paketler, native eklentiler gibi tek bir iş yapmak yerine, birden çok native eklenti ve fonksiyonları kullanarak iş süreçlerini sarmalarlar ve kullanıcıya üst-seviye Python fonksiyonları sunarlar. Örneğin, `QTGMC` ya da `SMDegrain`; arka planda `mvtools`, `nnedi3`, `fmtconv` gibi birçok `native` eklentiyi kullanırlar. Script paketleri, paketlerin gelişim süreci devam ederken bulundukları döneme göre, klasik ve modern paketler olmak üzere iki gruba ayrılır.
 
-#### 2.1. Klasik Paketler: havsfunc (AviSynth portları), mvsfunc, vb...
-VapourSynth ilk yayınladığında halihazırda kullanılan yüzlerce Avisynth script'i bulunuyordu ve bu script'lerin VapourSynth'te nasıl kullanılacakları probleminin çözülmesi gerekiyordu. Böyle bir zamanda, AviSynth scriptleri iki ayrı paket içinde VapourSynth'e port edildi. Bunlardan ilki, `havsfunc` paketinde (HolyWu's AviSynth Functions), HolyWu isimli geliştirici, Avisynth'e ait önemli onlarca hazır script'i Python'a çevirdi ve `havsfunc.py` isimli dev dosyanın içinde topladı. Böylece artık onlarca satır kod yazmadan `haf.QTGMC(clip)` yazarak eski Avisynth'e ait QTGMC filtresi ve daha onlarca filtre VapourSynth'ten artık kullanılabilir hale geldi.
+#### **2.1. Klasik Paketler: havsfunc (Avisynth portları), mvsfunc ve diğer port'lar**
+VapourSynth ilk yayınlandığında, o gün kullanımda yüzlerce Avisynth script'i bulunuyordu. Bu script'lerin VapourSynth'e nasıl taşınacakları probleminin çözülmesi gerekiyordu. Böyle bir dönemde, Avisynth script'leri iki ayrı büyük paket içinde VapourSynth'e port edildi. 
+
+##### **havsfunc**
+Bunlardan ilki `havsfunc` paketi (HolyWu's Avisynth Functions), HolyWu isimli geliştirici tarafından port edildi. HolyWu, Avisynth'e ait onlarca hazır script'i Python'a çevirdi ve `havsfunc.py` isimli dev bir dosyanın içinde topladı. Böylece, artık onlarca satır kod yazmadan sadece `haf.QTGMC(clip)` fonksiyonunu çağırarak eski Avisynth'e ait QTGMC filtresi ve diğer Avisynth filtrelerinin önemli bir bölümü VapourSynth üzerinde kullanılabilir hale geldi.
 
 ::: {.callout-note title="havsfunc GitHub Sayfası"}
-havsfunc'a [havsfunc GitHub Sayfası](https://github.com/HomeOfVapourSynthEvolution/havsfunc)'ndan erişilebilir.
+havsfunc'a [havsfunc GitHub Sayfası](https://github.com/HomeOfVapourSynthEvolution/havsfunc) üzerinden erişilebilir.
+
+havsfunc geliştiricisi, Kasım 2025'te havsfunc.py dosyasındaki fonksiyonların tamamına yakınını dosyadan kaldırarak depoyu sadeleştirmişti. Eski monolitik versiyon deponun geçmiş release'lerinde halen bulunmaktadır.
 :::
 
-Diğer yandan, aynı dönemde mvsfunc isimli geliştirici mvsfunc isimli paketi geliştirdi. Bu paket, `mvsfunc.py` isimli dosya kullanıcıların alt-seviye işlemlerle ilgilenmeden renk uzayı dönüşümleri, bit derinliği ayarları ve BM3D gibi zorlu gürültü temizleyicilerini kolayca kullanabilmelerini sağladı.
+::: {.callout-note title="Eski havsfunc.py Dosyasına Online Erişim"}
+Eğer havsfunc.py dosyasının eski dev dosya halini görmek isterseniz GitHub deposu üzerinden bu dosyaya erişmek mümkün. Bunun için, deponun eski release/tag'lerine ulaşmak gerekiyor. Örneğin, havsfunc.py'nin eski halini içeren r31 versiyonuna aşağıdaki linkten ulaşılabilir.
 
-Zaman içinde, VapourSynth ile yapılan video encoding işlemleri, geliştirme ortamlarını doğrudan Python Programlama Dili'nin içine kurmuş olmalarının önemli bir faydasını gördüler. Programlama paradigmaları ve prensiplerinden faydalanmak şeklinde kendini gösteren bu fayda 2000'lerde yazılan Avisynth script'lerinin ve VapourSynth'e port edilen yukarıda anlatılan paketlerin zayıf yönlerini daha belirgin şekilde hissettirdi.
+[r31/havsfunc.py](https://github.com/HomeOfVapourSynthEvolution/havsfunc/blob/r31/havsfunc.py)
+:::
+
+
+::: {.callout-note title="Eski havsfunc.py Dosyasına Yerelde Erişim"}
+Eğer dosyayı bilgisayarınıza indirmek isterseniz depoyu klonlamanız gerekir.
+
+```bash
+git clone https://github.com/HomeOfVapourSynthEvolution/havsfunc.git
+cd havsfunc
+```
+
+Sonra r31 versiyonuna gidelim.
+
+```bash
+git checkout r31
+```
+
+Şimdi dizin içindeki havsfunc.py dosyasını bir kod/metin editöründe açarak dosyanın eski halini bilgisayarınızda inceleyebilirsiniz.
+:::
+
+##### **mvsfunc**
+Diğer yandan, aynı dönemde mawen1250 isimli geliştirici `mvsfunc` isimli paketi geliştirdi. Bu paketin içerdiği `mvsfunc.py` isimli dosya ile kullanıcılar, alt-seviye işlemlerle uğraşmadan renk uzayı dönüşümleri, bit derinliği ayarları ve BM3D gibi gürültü temizleyicileri VapourSynth üzerinde kolayca kullanabilir hale geldiler.
+
+
+
+::: {.callout-note title="mvsfunc GitHub Sayfası"}
+mvsfunc'a [mvsfunc GitHub Sayfası](https://github.com/HomeOfVapourSynthEvolution/mvsfunc) üzerinden erişilebilir.
+:::
+
+::: {.callout-note title="Eski mvsfunc.py Dosyasına Online Erişim"}
+Modern paketlerin gelişmesi ve dominant hale gelmesi ile mvsfunc paketinin, havsfunc paketinde olduğu gibi geliştiricisi tarafından içi boşaltılmadı ancak artık geliştirilmiyor. Son versiyonu r10 ismi ile 2023'te yayınlandı.
+
+[mvsfunc.py dosyası](https://github.com/HomeOfVapourSynthEvolution/mvsfunc/blob/master/mvsfunc/mvsfunc.py)
+:::
+
+Zamanla, VapourSynth ile Python programlama dili kullanılarak yapılan video encoding işlemleri, geliştirme ortamlarını doğrudan modern bir programlama dilinin içine kurmuş olmalarının faydalarını gördüler. Yazılım mühendisliğinin yazılım geliştirme süreçlerine ait paradigmaları, VapourSynth ile video encoding dünyasına sızmış oldu. Böylece, 2000'lerde yazılan Avisynth script'lerinin ve VapourSynth'e port edilen ilk nesil script paketlerinin zayıf yönleri daha belirgin şekilde açığa çıktı.
   
-##### Eski Script ve Paketlerin Zayıf Yönleri Nelerdi?
+##### **Eski Script ve Paketlerin Zayıf Yönleri Nelerdi?**
 
-- **Tek parça (Monolitik) yapı:** `havsfunc.py` içinde birbiriyle alakasız onlarca filtre (deinterlace, denoise, sharpen, dehalo...) aynı 5.000 satırlık dosyada üst üste yığılmıştı. Sadece küçük bir filtreye ihtiyacın olsa bile tüm dosyayı taşıyordun.
-- **Eski AviSynth Script Kod Yazım Alışkanlıkları:** Kodlar Python'un ve modern programlama dillerinin temel özelliklerinden (sınıflar, tür tanımları) faydalanmak yerine, eski AviSynth fonksiyonlarının birebir çevirisi gibi yazılmıştı. Bu yüzden VS Code gibi bir editörde açıldıklarında hangi parametrenin ne aldığı ile ilgili ciddi zorluk yaşanıyordu.
-- **Kod Bakım Zorluğu:** Tek bir geliştiriciye ait olduklarından güncellenme ve hata ayıklama zorlaştı.
+- **Tek parça (Monolitik) yapı:** `havsfunc.py` içinde birbiriyle ilgisi bulunmayan onlarca filtre (deinterlace, denoise, sharpen, dehalo...) aynı 5000 satırlık dosyada bir arada bulunuyordu. Tek bir filtre için bile tüm dosya gerekiyordu.
 
-Bu aşamada [JET (Jaded Encoding Thaumaturgy)](https://github.com/Jaded-Encoding-Thaumaturgy) encoder ekibi işte VapourSynth'in ilk dönemine ait bu klasik paketleri modern yazılım mühendisliği ile baştan kurguladı.
+- **Eski Avisynth Script Kod Yazım Alışkanlıkları:** Kod, programlama dillerine ait temel araçları (sınıflar, tür tanımları) kullanmak yerine eski Avisynth fonksiyonlarının birebir çevirisi gibi yazılmıştı. Bu yüzden, VS Code gibi bir editörde açıldıklarında fonksiyonların hangi parametrelerinin ne türden değerler aldıkları ile ilgili büyük zorluklar yaşanıyordu.
 
-#### 2.2. Modern Paketler
+- **Kod Bakım Zorluğu:** Tüm kod tek bir geliştiriciye ait olduğundan güncellenme ve hata ayıklama sürecinde zorluklar vardı.
 
-(JET — Jaded Encoding Thaumaturgy) tarafından geliştirilen `vstools`, `vsdenoise`, `vsdeband`, `vsdehalo`, `vsmasktools`, `vsscale` gibi tür tanımları yapılmış ve aktif geliştirilen modüler paketler.
+Bu aşamada JET (Jaded Encoding Thaumaturgy) encoder ekibi, VapourSynth'in ilk dönemine ait bu eski nesil klasik paketleri modern yazılım mühendisliği kuralları ile yeniden kurguladı.
 
+#### **2.2. Modern Paketler**
 
-## VSRepo Nedir?
-VSRepo, VapourSynth eklentilerini (.dll / binary plugin'ler) ve yardımcı Python script'lerini tek komutla indirip kurmaya, güncellemeye ve bağımlılıklarını yönetmeye yarayan resmi, durumsuz (stateless) bir paket yöneticisi ve paket deposudur. VapourSynth'in yaratıcısı Fredrik Mellbin (Myrsloik) tarafından tasarlanıp geliştirilmiştir. İlk olarak 11 Temmuz 2018'de Doom9 forumunda [VSRepo - the official easy plugin manager](https://forum.doom9.org/showthread.php?p=1846537) başlığıyla topluluğa sunulmuş, 22 Temmuz 2018'de resmi VapourSynth blogunda [VSRepo - A simple package repository for VapourSynth](https://www.vapoursynth.com/2018/07/22/vsrepo-a-simple-package-repository-for-vapoursynth) yazısıyla duyurulmuştur.
+Modern paketler [JET (Jaded Encoding Thaumaturgy)](https://github.com/Jaded-Encoding-Thaumaturgy) grubu tarafından geliştirildi. Bu aşamada, eski Avisynth script'lerinden modern programlama paradigmalarına tam geçiş sağlandı. JET grubu geliştirdiği paketleri `vstools`, `vsdenoise`, `vsdeband`, `vsdehalo`, `vsmasktools`, `vsscale` şeklinde isimlendirdi. Bu paketler tam olgunluğa sahip bir Python paketinin tüm özelliklerine sahiptir. Günümüzde aktif olarak geliştirilmektedirler.
 
-AviSynth döneminden miras kalan en büyük problem, eklenti kurulumunun tamamen manuel ve dağınık olmasıydı. VSRepo; 
+#### **Eski (Klasik) ve Yeni (Modern) Nesillerin Karşılaştırması**
 
-* DLL arama ve doğru dizine kopyalama
-* bağımlılık cehennemini (dependency hell) otomatik olarak çözme
-* Versiyon takibi ve güncelleme
+İki nesili aşağıdaki şekilde karşılaştırılabilir:
 
-problemlerini çözmek için ortaya çıkmıştır.
+| Özellik | Eski Nesil (`havsfunc` / `mvsfunc`) | Modern Nesil (`JET` Paketleri) |
+| --- | --- | --- |
+| **Paket Tasarımı** | Tüm script'lerin tek bir büyük `.py` dosyasında yer aldığı monolitik yapı | Her işin ayrı pakete bölündüğü modüler yapı (`vsdenoise`, `vsscale`, `vsdeband`, `vstools`) |
+| **Kurulum** | Dosyayı indirip kopyalama veya `vsrepo` | Python paket yöneticisi ile kurulum: `pip install` |
+| **Kod Tasarımı** | Fonksiyonlar, zayıf tür bilgisi | Nesne yönelimli (sınıflar / arayüzler), tam tür güvenliği ve IDE otomatik tamamlama |
+| **Görevi** | Native eklentiler kullanılarak yapılan alt-seviye işlemleri sarmalayıp üst-seviye arayüz sunmak | Aynı görev, ancak daha temiz, güncel ve bakımı kolay bir tasarımla |
 
-
-
-
-::: {.callout-note title="VSRepo'nun Gelişimi ve Geleceği"}
-VSRepo ilk yayınlandığında, Windows kurulumu için kurulumla birlikte gelen bir vsrepo.py script'i olarak çalışıyordu. VapourSynth R74'ten itibaren CSRepo, pip ortamına taşındı ve PyPI üzerinden kurulabilen bir paket (pip install vsrepo - v2.0+) haline geldi.
-
-Fredrik Mellbin, uzun vadede tüm eklenti ve script'lerin doğrudan pip üzerinden dağıtılmasını ve VSRepo'nun zamanla devreden çıkmasını hedeflediğini açıklamıştır. Ancak pek çok klasik C++ eklentisi henüz PyPI paketine dönüşmediği için, VSRepo bugün hala modern Python ortamı ile klasik VapourSynth eklentileri arasında aracı görevi görmektedir.
-:::
-
-
-
-
-::: {.callout-note title="Linux Kullanıcıları İçin Not"}
-Resmi VSRepo veritabanı ağırlıklı olarak Windows için derlenmiş eklentiler (`.dll`) ve platformdan bağımsız Python script'leri için tasarlanmıştır. Bu nedenle `vsrepo install lsmas` gibi komutlar Linux'te hazır derlenmiş `.so` eklentilerini indirmez. Linux ortamında `lsmas` veya `ffms2` gibi C++ eklentilerini kullanılan Linux dağıtımına ait paket yöneticisi ile (`apt`, `pacman`/AUR vb.), kaynak koddan derleyerek ya da R74+ sonrası gelen `pip` paketleri ile kurmak gerekir.
-:::
+---
+v0.1 beta

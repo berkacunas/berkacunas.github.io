@@ -85,7 +85,7 @@ Bu aşamada JET (Jaded Encoding Thaumaturgy) encoder ekibi, VapourSynth'in ilk d
 
 Modern paketler [JET (Jaded Encoding Thaumaturgy)](https://github.com/Jaded-Encoding-Thaumaturgy) grubu tarafından geliştirildi. Bu aşamada, eski Avisynth script'lerinden modern programlama paradigmalarına tam geçiş sağlandı. JET grubu geliştirdiği paketleri `vstools`, `vsdenoise`, `vsdeband`, `vsdehalo`, `vsmasktools`, `vsscale` şeklinde isimlendirdi. Bu paketler tam olgunluğa sahip bir Python paketinin tüm özelliklerine sahiptir. Günümüzde aktif olarak geliştirilmektedirler.
 
-#### **Eski (Klasik) ve Yeni (Modern) Nesillerin Karşılaştırması**
+## **Eski (Klasik) ve Yeni (Modern) Nesillerin Karşılaştırması**
 
 İki nesili aşağıdaki şekilde karşılaştırılabilir:
 

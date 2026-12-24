@@ -162,8 +162,12 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
    
   <ul>
   <li><a href="#doğal-native-eklentiler" id="toc-doğal-native-eklentiler" class="nav-link active" data-scroll-target="#doğal-native-eklentiler">1. Doğal (Native) Eklentiler</a></li>
-  <li><a href="#python-script-paketleri" id="toc-python-script-paketleri" class="nav-link" data-scroll-target="#python-script-paketleri">2. Python Script Paketleri</a></li>
-  <li><a href="#eski-klasik-ve-yeni-modern-nesillerin-karşılaştırması" id="toc-eski-klasik-ve-yeni-modern-nesillerin-karşılaştırması" class="nav-link" data-scroll-target="#eski-klasik-ve-yeni-modern-nesillerin-karşılaştırması"><strong>Eski (Klasik) ve Yeni (Modern) Nesillerin Karşılaştırması</strong></a></li>
+  <li><a href="#python-script-paketleri" id="toc-python-script-paketleri" class="nav-link" data-scroll-target="#python-script-paketleri">2. Python Script Paketleri</a>
+  <ul class="collapse">
+  <li><a href="#klasik-paketler-havsfunc-avisynth-portları-mvsfunc-ve-diğer-portlar" id="toc-klasik-paketler-havsfunc-avisynth-portları-mvsfunc-ve-diğer-portlar" class="nav-link" data-scroll-target="#klasik-paketler-havsfunc-avisynth-portları-mvsfunc-ve-diğer-portlar">2.1. Klasik Paketler: havsfunc (Avisynth portları), mvsfunc ve diğer port’lar</a></li>
+  <li><a href="#modern-paketler" id="toc-modern-paketler" class="nav-link" data-scroll-target="#modern-paketler">2.2. Modern Paketler</a></li>
+  </ul></li>
+  <li><a href="#eski-klasik-ve-yeni-modern-nesillerin-karşılaştırması" id="toc-eski-klasik-ve-yeni-modern-nesillerin-karşılaştırması" class="nav-link" data-scroll-target="#eski-klasik-ve-yeni-modern-nesillerin-karşılaştırması">Eski (Klasik) ve Yeni (Modern) Nesillerin Karşılaştırması</a></li>
   </ul>
 </nav>
     </div>
@@ -190,18 +194,18 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 
 
 <p>Video okuma, restorasyon, denoising, filtering ve ileri seviye görüntü işleme gibi işlemler için VapourSynth topluluğu tarafından aktif olarak geliştirilen eklentiler kullanılır. Eklentiler, <strong>doğal (<code>native</code>) eklentiler</strong> ve <strong>Python script paketleri</strong> olarak iki ana gruba ayrılır.</p>
-<section id="doğal-native-eklentiler" class="level3">
-<h3 class="anchored" data-anchor-id="doğal-native-eklentiler">1. Doğal (Native) Eklentiler</h3>
+<section id="doğal-native-eklentiler" class="level2">
+<h2 class="anchored" data-anchor-id="doğal-native-eklentiler">1. Doğal (Native) Eklentiler</h2>
 <p>Bu eklentiler C, C++, Rust ya da Zig dilleri ile yazılıp derlenmiş (<code>.dll / .so</code> uzantılı) dinamik kütüphane dosyalarından oluşur. <code>vs.core</code> ile doğrudan VapourSynth C API’si üzerinden konuşurlar. Koda eklendiklerinde <code>core.&lt;namespace&gt;</code> altına kendilerini kaydederler ve bu şekilde erişilirler (örneğin <code>core.lsmas</code>, <code>core.bm3d</code>).</p>
 </section>
-<section id="python-script-paketleri" class="level3">
-<h3 class="anchored" data-anchor-id="python-script-paketleri">2. Python Script Paketleri</h3>
+<section id="python-script-paketleri" class="level2">
+<h2 class="anchored" data-anchor-id="python-script-paketleri">2. Python Script Paketleri</h2>
 <p>Bu paketler, native eklentiler gibi tek bir iş yapmak yerine, birden çok native eklenti ve fonksiyonları kullanarak iş süreçlerini sarmalarlar ve kullanıcıya üst-seviye Python fonksiyonları sunarlar. Örneğin, <code>QTGMC</code> ya da <code>SMDegrain</code>; arka planda <code>mvtools</code>, <code>nnedi3</code>, <code>fmtconv</code> gibi birçok <code>native</code> eklentiyi kullanırlar. Script paketleri, paketlerin gelişim süreci devam ederken bulundukları döneme göre, klasik ve modern paketler olmak üzere iki gruba ayrılır.</p>
-<section id="klasik-paketler-havsfunc-avisynth-portları-mvsfunc-ve-diğer-portlar" class="level4">
-<h4 class="anchored" data-anchor-id="klasik-paketler-havsfunc-avisynth-portları-mvsfunc-ve-diğer-portlar"><strong>2.1. Klasik Paketler: havsfunc (Avisynth portları), mvsfunc ve diğer port’lar</strong></h4>
+<section id="klasik-paketler-havsfunc-avisynth-portları-mvsfunc-ve-diğer-portlar" class="level3">
+<h3 class="anchored" data-anchor-id="klasik-paketler-havsfunc-avisynth-portları-mvsfunc-ve-diğer-portlar">2.1. Klasik Paketler: havsfunc (Avisynth portları), mvsfunc ve diğer port’lar</h3>
 <p>VapourSynth ilk yayınlandığında, o gün kullanımda yüzlerce Avisynth script’i bulunuyordu. Bu script’lerin VapourSynth’e nasıl taşınacakları probleminin çözülmesi gerekiyordu. Böyle bir dönemde, Avisynth script’leri iki ayrı büyük paket içinde VapourSynth’e port edildi.</p>
-<section id="havsfunc" class="level5">
-<h5 class="anchored" data-anchor-id="havsfunc"><strong>havsfunc</strong></h5>
+<section id="havsfunc" class="level4">
+<h4 class="anchored" data-anchor-id="havsfunc"><strong>havsfunc</strong></h4>
 <p>Bunlardan ilki <code>havsfunc</code> paketi (HolyWu’s Avisynth Functions), HolyWu isimli geliştirici tarafından port edildi. HolyWu, Avisynth’e ait onlarca hazır script’i Python’a çevirdi ve <code>havsfunc.py</code> isimli dev bir dosyanın içinde topladı. Böylece, artık onlarca satır kod yazmadan sadece <code>haf.QTGMC(clip)</code> fonksiyonunu çağırarak eski Avisynth’e ait QTGMC filtresi ve diğer Avisynth filtrelerinin önemli bir bölümü VapourSynth üzerinde kullanılabilir hale geldi.</p>
 <div class="callout callout-style-default callout-note callout-titled">
 <div class="callout-header d-flex align-content-center">
@@ -250,8 +254,8 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </div>
 </div>
 </section>
-<section id="mvsfunc" class="level5">
-<h5 class="anchored" data-anchor-id="mvsfunc"><strong>mvsfunc</strong></h5>
+<section id="mvsfunc" class="level4">
+<h4 class="anchored" data-anchor-id="mvsfunc"><strong>mvsfunc</strong></h4>
 <p>Diğer yandan, aynı dönemde mawen1250 isimli geliştirici <code>mvsfunc</code> isimli paketi geliştirdi. Bu paketin içerdiği <code>mvsfunc.py</code> isimli dosya ile kullanıcılar, alt-seviye işlemlerle uğraşmadan renk uzayı dönüşümleri, bit derinliği ayarları ve BM3D gibi gürültü temizleyicileri VapourSynth üzerinde kolayca kullanabilir hale geldiler.</p>
 <div class="callout callout-style-default callout-note callout-titled">
 <div class="callout-header d-flex align-content-center">
@@ -282,8 +286,8 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </div>
 <p>Zamanla, VapourSynth ile Python programlama dili kullanılarak yapılan video encoding işlemleri, geliştirme ortamlarını doğrudan modern bir programlama dilinin içine kurmuş olmalarının faydalarını gördüler. Yazılım mühendisliğinin yazılım geliştirme süreçlerine ait paradigmaları, VapourSynth ile video encoding dünyasına sızmış oldu. Böylece, 2000’lerde yazılan Avisynth script’lerinin ve VapourSynth’e port edilen ilk nesil script paketlerinin zayıf yönleri daha belirgin şekilde açığa çıktı.</p>
 </section>
-<section id="eski-script-ve-paketlerin-zayıf-yönleri-nelerdi" class="level5">
-<h5 class="anchored" data-anchor-id="eski-script-ve-paketlerin-zayıf-yönleri-nelerdi"><strong>Eski Script ve Paketlerin Zayıf Yönleri Nelerdi?</strong></h5>
+<section id="eski-script-ve-paketlerin-zayıf-yönleri-nelerdi" class="level4">
+<h4 class="anchored" data-anchor-id="eski-script-ve-paketlerin-zayıf-yönleri-nelerdi">Eski Script ve Paketlerin Zayıf Yönleri Nelerdi?</h4>
 <ul>
 <li><p><strong>Tek parça (Monolitik) yapı:</strong> <code>havsfunc.py</code> içinde birbiriyle ilgisi bulunmayan onlarca filtre (deinterlace, denoise, sharpen, dehalo…) aynı 5000 satırlık dosyada bir arada bulunuyordu. Tek bir filtre için bile tüm dosya gerekiyordu.</p></li>
 <li><p><strong>Eski Avisynth Script Kod Yazım Alışkanlıkları:</strong> Kod, programlama dillerine ait temel araçları (sınıflar, tür tanımları) kullanmak yerine eski Avisynth fonksiyonlarının birebir çevirisi gibi yazılmıştı. Bu yüzden, VS Code gibi bir editörde açıldıklarında fonksiyonların hangi parametrelerinin ne türden değerler aldıkları ile ilgili büyük zorluklar yaşanıyordu.</p></li>
@@ -292,13 +296,13 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <p>Bu aşamada JET (Jaded Encoding Thaumaturgy) encoder ekibi, VapourSynth’in ilk dönemine ait bu eski nesil klasik paketleri modern yazılım mühendisliği kuralları ile yeniden kurguladı.</p>
 </section>
 </section>
-<section id="modern-paketler" class="level4">
-<h4 class="anchored" data-anchor-id="modern-paketler"><strong>2.2. Modern Paketler</strong></h4>
+<section id="modern-paketler" class="level3">
+<h3 class="anchored" data-anchor-id="modern-paketler">2.2. Modern Paketler</h3>
 <p>Modern paketler <a href="https://github.com/Jaded-Encoding-Thaumaturgy">JET (Jaded Encoding Thaumaturgy)</a> grubu tarafından geliştirildi. Bu aşamada, eski Avisynth script’lerinden modern programlama paradigmalarına tam geçiş sağlandı. JET grubu geliştirdiği paketleri <code>vstools</code>, <code>vsdenoise</code>, <code>vsdeband</code>, <code>vsdehalo</code>, <code>vsmasktools</code>, <code>vsscale</code> şeklinde isimlendirdi. Bu paketler tam olgunluğa sahip bir Python paketinin tüm özelliklerine sahiptir. Günümüzde aktif olarak geliştirilmektedirler.</p>
 </section>
 </section>
 <section id="eski-klasik-ve-yeni-modern-nesillerin-karşılaştırması" class="level2">
-<h2 class="anchored" data-anchor-id="eski-klasik-ve-yeni-modern-nesillerin-karşılaştırması"><strong>Eski (Klasik) ve Yeni (Modern) Nesillerin Karşılaştırması</strong></h2>
+<h2 class="anchored" data-anchor-id="eski-klasik-ve-yeni-modern-nesillerin-karşılaştırması">Eski (Klasik) ve Yeni (Modern) Nesillerin Karşılaştırması</h2>
 <p>İki nesili aşağıdaki şekilde karşılaştırılabilir:</p>
 <table class="caption-top table">
 <colgroup>

@@ -10,6 +10,9 @@ format:
       - text: |
         #   <meta property="og:image" content="https://berkacunas.github.io/assets/images/encoding/video-encoding-with-vapoursynth-and-x265/part4/cover-of-history-of-vsplugins.jpeg">
 ---
+
+![](/assets/images/encoding/video-encoding-with-vapoursynth-and-x265/part4/cover-of-history-of-vsplugins.jpeg)
+
 Video okuma, restorasyon, denoising, filtering ve ileri seviye görüntü işleme gibi işlemler için VapourSynth topluluğu tarafından aktif olarak geliştirilen eklentiler kullanılır. Eklentiler, **doğal (`native`) eklentiler** ve **Python script paketleri** olarak iki ana gruba ayrılır.
 
 ## 1. Doğal (Native) Eklentiler

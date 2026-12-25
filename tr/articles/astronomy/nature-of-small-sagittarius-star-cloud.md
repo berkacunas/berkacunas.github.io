@@ -11,6 +11,8 @@ format:
           <meta property="og:image" content="https://berkacunas.github.io/assets/images/astronomy/nature-of-small-sagittarius-star-cloud/cover-of-small-sagittarius-star-cloud.jpeg">
 ---
 
+![](/assets/images/astronomy/nature-of-small-sagittarius-star-cloud/cover-of-small-sagittarius-star-cloud.jpeg)
+
 ## İlk Gözlem
 2018 yazında ışık kirliliğinin İstanbul'a göre daha az olduğu Bodrum, Akçabük'te, gece 11 sularında dürbünle Yay Takımyıldızı'nda dolaşırken o güne kadar İstanbul'dan fark etmediğim Küçük Yay Yıldız Bulutu'nu bulmuştum. Dürbünden gördüğüm 5 derecelik alan içinde çoğunluğu sıcak mavi ve beyaz yıldızlardan oluşan 1000 kadar yıldız ışıl ışıl parlıyordu.
 

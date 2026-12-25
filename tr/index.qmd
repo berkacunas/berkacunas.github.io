@@ -6,6 +6,8 @@ Yazılım, bilişim, açık kaynak ve amatör astronomi üzerine teknik notlar, 
 
 * [Güneş’in Gökyüzünde Değişen Görünür Büyüklüğü](articles/astronomy/changing-apparent-size-of-the-sun-in-the-sky-the.md) - *Güneş’in gökyüzündeki açısal büyüklüğünün mevsimsel olarak nasıl değiştiğini gösteren amatör teleskop fotoğrafçılığı çalışması.* `24 Kasım 2026`
 
+* [Küçük Yay Yıldız Bulutu'nun Yapısı ve Gökyüzündeki Konumu](articles/astronomy/changing-apparent-size-of-the-sun-in-the-sky-the.md) - *Küçük Yay Yıldız Bulutu'nun yapısı ve gökyüzündeki konumu üzerine bir amatör astronomi yazısı.* `25 Aralık 2026`
+
 ## <img src="/assets/icons/library-big.png" width="24" style="vertical-align: middle; padding-bottom: 4px;" alt=""> Teknik Rehberler
 
 ### <img src="/assets/icons/film.png" width="22" style="vertical-align: middle; padding-bottom: 4px;" alt=""> Video Encoding

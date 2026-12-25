@@ -112,6 +112,118 @@
     "text": "Filtre dosyalarını incelemek için warpenterprises, avisynth hakkında bilgi için avisynth.nl adresleri faydalı olacaktır. \nconvolution3d https://web.archive.org/web/2016/http://www.avisynth.nl/users/warpenterprises/files/convolution3d_25_dll_20030422.zip\nMaskTools, LimitedSharpen’ın çalışmak için ihtiyaç duyduğu çekirdek eklentidir. https://web.archive.org/web/2008/http://manao4.free.fr/MaskTools-v1.5.8.zip\nLimitedSharpen Script’i. (Dosya yolu, avisynth script’i başında import edilerek kullanılır) LimitedSharpen.avsi\nİyi çalışmalar."
   },
   {
+    "objectID": "tr/articles/astronomy/changing-apparent-size-of-the-sun-in-the-sky-the.html",
+    "href": "tr/articles/astronomy/changing-apparent-size-of-the-sun-in-the-sky-the.html",
+    "title": "Güneş’in Gökyüzünde Değişen Görünür Büyüklüğü",
+    "section": "",
+    "text": "Bu yazının İngilizce sürümü de mevcuttur."
+  },
+  {
+    "objectID": "tr/articles/astronomy/changing-apparent-size-of-the-sun-in-the-sky-the.html#çalışmanın-amacı",
+    "href": "tr/articles/astronomy/changing-apparent-size-of-the-sun-in-the-sky-the.html#çalışmanın-amacı",
+    "title": "Güneş’in Gökyüzünde Değişen Görünür Büyüklüğü",
+    "section": "Çalışmanın Amacı",
+    "text": "Çalışmanın Amacı\nBu çalışmada, Dünya’nın Güneş çevresindeki yörüngesinde Güneş’e en yakın ve en uzak olduğu tarihlerde teleskop ile fotoğraflarının çekilmesi ve bu fotoğraflar üzerinde yapılacak karşılaştırma ile yıldızın çapındaki değişimin görüntülenmesi amaçlanmıştır. Çalışmadaki fotoğraflar, ön-açıklığına Baader Beyaz Işık Güneş Filtresi bağlı Skywatcher 8” Explorer aynalı teleskop objektif olarak kullanılarak, teleskoba prime-focus metodu ile bağlı Canon EOS 650D fotoğraf makinesi ile alınmıştır."
+  },
+  {
+    "objectID": "tr/articles/astronomy/changing-apparent-size-of-the-sun-in-the-sky-the.html#başlarken-daha-kolay-bir-hedef-olarak-uydumuz-ay",
+    "href": "tr/articles/astronomy/changing-apparent-size-of-the-sun-in-the-sky-the.html#başlarken-daha-kolay-bir-hedef-olarak-uydumuz-ay",
+    "title": "Güneş’in Gökyüzünde Değişen Görünür Büyüklüğü",
+    "section": "Başlarken Daha Kolay Bir Hedef Olarak Uydumuz Ay",
+    "text": "Başlarken Daha Kolay Bir Hedef Olarak Uydumuz Ay\nGökyüzünde bize en tanıdık iki cisim için zorlanmadan Güneş ve Ay’dır diyebiliriz. Yıldızlar, asterizmler ve takımyıldızlarını da tanıyabiliriz ancak çoğunu isimleri ile bilmeyiz. Geceleri Ay’a baktığımızda Ay’ın evrelerinin olduğunu henüz çok küçük yaşta öğreniriz. Ancak Ay’ın gökyüzünde zaman zaman daha büyük ya da daha küçük göründüğünü farketmek için daha keskin bir gözlemci olmak gerekir. Buradaki daha büyük olma hali Ay doğarken ve ufka yakınken bir göz yanılsaması olarak Ay’ı daha büyük algılamamızdan farklı bir durumdur. Biri algısal bir yanılsamayken diğerinde Ay bize gerçekten daha yakın ya da daha uzak olduğu için gökyüzünde daha büyük ya da daha küçük görünür. Modern çağda astronomi geliştirken Ay’ın en büyük göründüğü haline Süper-Ay, en küçük göründüğü haline ise Mikro-Ay demişler. Ay’ın gökyüzündeki görünür boyutundaki bu değişim Dünya çevresindeki yörüngesinin elips şeklinde olmasından kaynaklanır. Yörünge düzlemi boyunca 1 tam tur atarken Ay Dünya’ya yaklaşır ve uzaklaşır. En yakın olduğu konuma yerberi (perigee), en uzak olduğu konuma da yeröte (apogee) denilir.\n\n Ay’ın Eliptik Yörüngesi ve Apsis Hareketi [1]"
+  },
+  {
+    "objectID": "tr/articles/astronomy/changing-apparent-size-of-the-sun-in-the-sky-the.html#dünyanın-güneş-çevresindeki-yörüngesi",
+    "href": "tr/articles/astronomy/changing-apparent-size-of-the-sun-in-the-sky-the.html#dünyanın-güneş-çevresindeki-yörüngesi",
+    "title": "Güneş’in Gökyüzünde Değişen Görünür Büyüklüğü",
+    "section": "Dünya’nın Güneş Çevresindeki Yörüngesi",
+    "text": "Dünya’nın Güneş Çevresindeki Yörüngesi\nŞimdi, buraya kadar üzerinden kısaca geçtiğimiz astronomi bilgimizi Güneş’e uyarlarsak, Dünya Güneş’in çevresinde dönerken Güneş de gökyüzünde büyüyüp küçülüyor mudur?\nGene eski bilgilerimizden hatırlayacak olursak Dünya’nın Güneş çevresindeki yörüngesi de, aynı Ay’ın Dünya çevresindeki yörüngesinde olduğu gibi eliptiktir.\n\n Mevsimler\n\nHer ne kadar Dünya’nın yörüngesi eliptik olsa da yörünge dışmerkezliği (eccentricity) 0.0167 gibi çok düşük bir değerdedir. Dünya’nın yörüngesi aslında kusursuz bir çembere çok yakındır. Eğer, bir kağıdın üzerine Dünya’nın yörüngesini muntazam şekilde çizseydik gözümüz bunu mükemmel bir çemberden ayırt edemezdi. Güneş Sistemi’ndeki gezegen yörüngeleri ile ilgili genel bir fikir edinmek için Dünya’nın yörünge dışmerkezliğini diğer gezegenlerin yörünge dışmerkezlik değerleri ile karşılaştırabiliriz. Buna göre; Venüs’ün dışmerkezliği 0.0068 ile Dünya’dan bile daha çemberken, Mars’ınki 0.0934 ve Merkür’ün ise 0.2056 gibi çok daha eliptik değerlere sahiptir.\n\n Güneş Sistemi İç Gezegen Yörüngeleri | centerplanetarysciences.org\n\nDünya’nın dışmerkezliği çok düşük olsa da, astronomik ölçekte bu çok düşük değer önemli farka neden olur. Dünya yörüngesinde Güneş’e en yakın olduğu günberi (perihelion) noktasında yıldızına uzaklığı 147.1 milyon km’yken, en uzak olduğu günöte (aphelion) noktasında 152,1 milyon km’dir. Dünya, Güneş çevresindeki yörüngesinde her 1 turda Güneş’e 5 milyon km. yaklaşıp uzaklaşmaktadır. Bu mesafe Güneş’e ortalama (mean distance) uzaklığının yaklaşık %3,3’üne karşılık gelir ve bunun bir sonucu olarak Güneş de aynı Ay gibi gökyüzünde dönemsel olarak büyür ve küçülür.\n\n Dünya’nın Güneş Çevresindeki Yörüngesi | Britannica\n\n\nDünya’nın Gerçek Zamanlı Güneş’e Uzaklığı\n\nGözlem noktamızdan baktığımızda üç boyutlu derinliği doğrudan algılayamadığımızdan gökyüzündeki cisimlerin büyüklüklerini açısal olarak ölçmekteyiz. Dünya, tam 1 tur attığı sürede Güneş’e uzaklığının nasıl %3.3’ü kadar yaklaşıp uzaklaşıyorsa gökyüzündeki açısal büyüküğü de ortalama büyüklüğünün %3.3’ü oranında değişir. Dünya Güneş’e en yakın olduğu günberi (perihelion) noktasından, kış ekinoksundan yaklaşık 10 gün kadar sonra 5 Ocak gibi geçer. Bu sırada Güneş’in gökyüzündeki açısal büyüklüğü 32' 32\" (32 yaydakikası 32 yaysaniyesine) ulaşır. En uzak günöte (aphelion) noktasından ise yaz ekinoksundan yaklaşık 10 gün kadar sonra 3 Temmuz gibi geçer ve bu konumdayken 31’ 28” açısal büyüklüktedir. (Tek tırnak ’ yaydakikası, çift tırnak ” yaysaniyesi için kullanılır. 1 derece 60 yaydakikasına ve 60 yaysaniyesi 1 yaydakikasına eşittir. 3600 yaysaniyesi 1 derecedir) Güneş günberi ve günöte noktaları arasında gökyüzünde 1 yaydakikası ya da 1 derecenin 1/60’ı kadar büyür ve küçülür. Bu açısal büyüklük tam da insan gözünün algılayabildiği en küçük açısal farka karşılık gelir."
+  },
+  {
+    "objectID": "tr/articles/astronomy/changing-apparent-size-of-the-sun-in-the-sky-the.html#amatör-astronominin-sürece-dahil-olduğu-nokta",
+    "href": "tr/articles/astronomy/changing-apparent-size-of-the-sun-in-the-sky-the.html#amatör-astronominin-sürece-dahil-olduğu-nokta",
+    "title": "Güneş’in Gökyüzünde Değişen Görünür Büyüklüğü",
+    "section": "Amatör Astronominin Sürece Dahil Olduğu Nokta",
+    "text": "Amatör Astronominin Sürece Dahil Olduğu Nokta\n\nBu çalışmaya kışın 11 Ocak 2020’de Dünya yörüngesinde Güneş’e en yakın konuma geldiğinde Güneş’i çekerek başladım. Yazın 5 Temmuz 2020’de Dünya Güneş’e en uzak konumdan geçerken tamamladım. En yakın ve en uzak konumları arasında Güneş’in gökyüzündeki açısal büyüklüğü 32.5 yaydakika ile 31.4 yaydakika arasında değişiyor. Çalışmadaki amacım Güneş’in açısal büyüklüğündeki bu 1.1 yay dakikalık farkı hazırladığım çeşitli grafiklerle göstermekti.\n– 24 Temmuz 2020 İstanbul (Çalışma dosyalarını son kez drive’a yüklerken)\n\nTeleskop ile doğrudan Güneş’e nişan almanın sonuçları tesadüfe yer bırakmayacak şekilde son derece trajiktir. Okulerden bir anlık bile bakmak, retinada kalıcı hasara ve ciddi ya da kalıcı görme kaybına yol açabilir. Güneş gözlemi yapmak için gözlem amacına uygun farklı türde filtreler kullanılır. Bu filtreler teleskobun ön-açıklığına (aperture) takılır. Böylece, okulerden Güneş gözlemi yapmak risksiz ve sağlıklı hale gelir. Amatör astronomlarca en yaygın kullanılan iki filtre türü Beyaz Işık Filtresi ile H-Alpha Filtresi’dir. H-Alpha Filtresi, Güneş yüzeyinin hemen üzerinde bulunan kromosfer tabakasındaki filament akıntılarını canlı olarak gözlemlemeyi sağlar ve bu yazının konusu dışında olduğundan ilgilenenler bu filtre türü ile ilgili ayrıca araştırma yapabilirler.\nBeyaz Işık Filtresi Güneş’in fotosferini (görünür yüzey) gösterir. Bu filtre ile Güneş diski ve yüzeyi, yüzeyindeki lekeler görüntülenebilir.\nBeyaz Işık Filtreleri astronomi gereçleri satan dükkanlardan ya da astronomi forumlarındaki güven duyulan satıcılardan astronomi dükkanlarına göre çok daha ucuza alınabilir.\n\n Baader Beyaz Işık Filtresi.\n\n\nBeyaz Işık Filtremi ilk teleskobumu aldıktan kısa bir süre sonra üyesi olduğu bir yerli astronomi forumundaki Satış bölümünden almıştım. Bu forumda, o tarihte Türkiye’de amatör astronomi dendiğinde ilk akla gelen isimler aktif olarak yazışıyorlardı ve onlardan onay almış filtreyi almaktan çekinmedim ancak bu filtre takılıyken, kullandığım süre boyunca asla çıplak gözle okulerden Güneş’e bakmadım. Her zaman kamera kullandım. Teleskobun açıklığına sıkıca oturtmak için karton ve ipi kendim ekledim.\n\n\n Teleskopun ön açıklığına sabitlenmiş Beyaz Işık Güneş Filtresi.\n\n\n Prime-Focus’ta takılı Fotoğraf Makinesi Elektronik Vizöründe Güneş\n\nKayıt alma ve işleme yöntemlerini, bu yazıda konuyu daha çeşitlendirmemek için atlıyorum. Her iki konuda ayrı birer yazının konusu olacak genişlikte konular."
+  },
+  {
+    "objectID": "tr/articles/astronomy/changing-apparent-size-of-the-sun-in-the-sky-the.html#karşılaştırmalar",
+    "href": "tr/articles/astronomy/changing-apparent-size-of-the-sun-in-the-sky-the.html#karşılaştırmalar",
+    "title": "Güneş’in Gökyüzünde Değişen Görünür Büyüklüğü",
+    "section": "Karşılaştırmalar",
+    "text": "Karşılaştırmalar\nGözleme başlarken ilk amaç, teleskobu tam olarak Güneş’e doğrultmak ve kameranın elektronik vizörüne Güneş’i düşürmek. Bu nedenle, ilk başta uzun enstantane ve yüksek ISO, Güneş’i vizörde bulmayı kolaylaştırır.\n\nParlak Güneş\n\n Başlarken henüz enstantane ve ISO ayarları yapılmadığından yüzeyi seçilemeyecek kadar parlak çıkan Güneş\n\nArtık sonuç bölümüne geçebiliriz. Fotoğrafları kameradan aldıktan ve stack’leme ile format değiştirme işlemlerini tamamladıktan sonra Photoshop’da tekrardan açtım. Fotoğraflarda Güneş bembeyazdı. Aşağıdaki fotoğraflardaki rengini estetik kaygıyla, gözümüzle gördüğümüz renge yakınlaştırmak için Photoshop’da yapay olarak verdim.\nBilindiği üzere Güneş tüm renklerde ışıma yapar ve tüm renklerin bir arada bulunduğu renk beyaz rengi olduğundan Güneş’in rengi beyazdır. Gözümüzle gökyüzünde gördüğümüz sarıya çalan rengi atmosferdeki gazların Güneş’ten gelen mavi dalga boylarını saçması (Rayleigh saçılması) sonucu oluşur. Gözümüze ulaşan ışıkta kırmızı, turuncu ve sarı dalga boyları çoğunlukta kalır.\n\n \n\n\n\nÜst üste bindirilmiş en uzak ve en yakın Güneş\n\n Büyüklük farkının belli olması için arkadaki Güneş daha koyu.\n\n\n\nYarılardan yan yana hizalanmış en uzak ve en yakın Güneş"
+  },
+  {
+    "objectID": "tr/articles/astronomy/changing-apparent-size-of-the-sun-in-the-sky-the.html#karşılaştırmalara-en-büyük-ve-en-küçük-ayın-eklenmesi",
+    "href": "tr/articles/astronomy/changing-apparent-size-of-the-sun-in-the-sky-the.html#karşılaştırmalara-en-büyük-ve-en-küçük-ayın-eklenmesi",
+    "title": "Güneş’in Gökyüzünde Değişen Görünür Büyüklüğü",
+    "section": "Karşılaştırmalara En Büyük ve En Küçük Ay’ın Eklenmesi",
+    "text": "Karşılaştırmalara En Büyük ve En Küçük Ay’ın Eklenmesi\nAy’ı da ekleyelim mi?\n\n \n\n\nAy fotoğraflarında Ay, Dolunay değil Dolunay’dan önceki gün evresinde. Çalışmayı yaptığım tarihte arşivimde super ve micro Ay fotoğrafları için Dolunay evresinde çekilmiş Ay fotoğrafları bulamadım. Bu nedenle en yakın ve uzak konumdayken Dolunay’a en yakın olduğu evrede çektiğim fotoğrafları kullandım."
+  },
+  {
+    "objectID": "tr/articles/astronomy/changing-apparent-size-of-the-sun-in-the-sky-the.html#güneş-tutulması-türlerinin-çekilen-en-yakın-ve-en-uzak-güneş-ve-ay-fotoğrafları-kullanılarak-ispatı",
+    "href": "tr/articles/astronomy/changing-apparent-size-of-the-sun-in-the-sky-the.html#güneş-tutulması-türlerinin-çekilen-en-yakın-ve-en-uzak-güneş-ve-ay-fotoğrafları-kullanılarak-ispatı",
+    "title": "Güneş’in Gökyüzünde Değişen Görünür Büyüklüğü",
+    "section": "Güneş Tutulması Türlerinin Çekilen En Yakın ve En Uzak Güneş ve Ay Fotoğrafları Kullanılarak İspatı",
+    "text": "Güneş Tutulması Türlerinin Çekilen En Yakın ve En Uzak Güneş ve Ay Fotoğrafları Kullanılarak İspatı\n\n Güneş Tutulması Türleri\n\nYukarıdaki fotoğrafı referans alarak Güneş Tutulması türlerinin üzerinden tek tek geçelim isterseniz:\n\nTam Güneş Tutulması: Ay’ın Güneş’in tamamını örtmesi gerek. Fotoğraftaki karşılığı:\n\nLargest Sun vs Largest Moon\nSmallest Sun vs Largest Moon\nSonuç: Süper-Ay Güneş’in tüm büyüklüklerini örtecek kadar büyük ve bu tür Güneş tutulması için Güneş'in büyüklüğünden bağımsız olarak Ay'ın büyüklüğü önemli.\n\nHalkalı Güneş Tutulması: Güneş Ay tarafından tamamen örtülemediğinde gerçekleşir. Fotoğraftaki karşılığı:\n\nLargest Sun vs Smallest Moon\nSmallest Sun vs Smallest Moon\nSonuç: Ay’ın en küçük hali Güneş’in en küçük halinden küçüktür. Ay küçük olduğunda Güneş'in büyüklüğünden bağımsız olarak Halkalı Güneş Tutulması kaçınılmaz olur.\n\nParçalı Güneş Tutulması: Bu tutulma türünde Ay Güneş’in tam önünden geçmez ve Güneş’in bir parçası örtülür. Örtülen kısım ile açıktaki kısmı ayıran terminatör çizgisi yay şeklindedir. Güneş hilal ya da yarım daire şeklinde görünür. Parçalı Güneş Tutulması’nda Ay ve Güneş’in büyüklükleri doğrudan bir rol oynamaz.\n\nBaşka bir çalışmada görüşmek üzere.\nKasım 2026\n\n\nİleri Okuma\n\n[1]: Ay’ın Apsis Hareketi"
+  },
+  {
+    "objectID": "tr/index.html",
+    "href": "tr/index.html",
+    "title": "Berk Acunas",
+    "section": "",
+    "text": "Yazılım, bilişim, açık kaynak ve amatör astronomi üzerine teknik notlar, projeler ve arşivler."
+  },
+  {
+    "objectID": "tr/index.html#doğa-bilimleri",
+    "href": "tr/index.html#doğa-bilimleri",
+    "title": "Berk Acunas",
+    "section": " Doğa Bilimleri",
+    "text": "Doğa Bilimleri\n\n Astronomi\n\nGüneş’in Gökyüzünde Değişen Görünür Büyüklüğü - Güneş’in gökyüzündeki açısal büyüklüğünün mevsimsel olarak nasıl değiştiğini gösteren amatör teleskop fotoğrafçılığı çalışması. 24 Kasım 2026"
+  },
+  {
+    "objectID": "tr/index.html#teknik-rehberler",
+    "href": "tr/index.html#teknik-rehberler",
+    "title": "Berk Acunas",
+    "section": " Teknik Rehberler",
+    "text": "Teknik Rehberler\n\n Video Encoding\n\nVapourSynth ve x265 ile Video Encoding\n\nBölüm 1: Temeller ve Tarihçe - 14 Aralık 2026\nBölüm 2: Python Ortamında VapourSynth Kurulumu - 17 Aralık 2026\nBölüm 3: Çekirdek VapourSynth Kütüphanesi - 18 Aralık 2026\nBölüm 4: VapourSynth Eklentilerinin Tarihçesi - 24 Aralık 2026\n\n\n Arşivden (2005)\n\nLambert’ın DVD’den DivX’e Encoding Rehberi - Erken dönem MPEG-4 kodlama iş akışlarına dair tarihsel kaynak. 14 Kasım 2026\nDoom9tr İçin AviSynth Denoiser Analizi - Eski AviSynth eklentileriyle film grenini ve kaynak gürültüsünü ele alan 2005 tarihli bir çalışma. 15 Kasım 2026\n\n\n\n Versiyon Kontrolü\n\nGit ile Dosya Versiyon Yönetimi - Git ile dosya versiyonunu geri/ileri sarma üzerine bir rehber. 18 Aralık 2026"
+  },
+  {
+    "objectID": "tr/index.html#hazırlanan-içerikler",
+    "href": "tr/index.html#hazırlanan-içerikler",
+    "title": "Berk Acunas",
+    "section": " Hazırlanan İçerikler",
+    "text": "Hazırlanan İçerikler\nŞu an Python, VapourSynth, qaac ve FFmpeg ile kurduğum video encoding pipeline’ı üzerine bir dökümana devam ediyorum.\n\nVapourSynth Otomasyonu: FFmpeg ile dinamik kırpma ve işletim sistemi düzeyinde IPC (vspipe) mimarisi.\nModern Encoding: Yüksek kaliteli HEVC/x265 kodlama iş akışları.\nSes Kodlama: qaac ile AAC-LC ve HE-AACv2 ses kodlama.\nLinux Sistem Yönetimi: Dosya Erişim İzinleri.\nWinUAE Amiga Emülatörü Kurulumu: Sıfırdan WinUAE Kurulum Rehberi.\n\nAyrıntılı dokümantasyon ve proje kaynak kodları yakında burada yayınlanacak.\n\n\nİkonlar: lucide.dev"
+  },
+  {
+    "objectID": "en/index.html",
+    "href": "en/index.html",
+    "title": "Berk Acunas",
+    "section": "",
+    "text": "Technical notes, projects and archives on software, open source, systems, computing and amateur astronomy."
+  },
+  {
+    "objectID": "en/index.html#natural-sciences",
+    "href": "en/index.html#natural-sciences",
+    "title": "Berk Acunas",
+    "section": " Natural Sciences",
+    "text": "Natural Sciences\n\n Astronomy\n\nThe Changing Apparent Size of the Sun in the Sky - An amateur telescope photography study illustrating how the Sun’s angular size in the sky varies seasonally. 24 November 2026"
+  },
+  {
+    "objectID": "en/index.html#technical-guides",
+    "href": "en/index.html#technical-guides",
+    "title": "Berk Acunas",
+    "section": " Technical Guides",
+    "text": "Technical Guides\n\n Video Encoding\n From the Archive (2005)\n\nLambert’s DVD to DivX Encoding Guide (In-Translation) - Historical reference on early MPEG-4 encoding workflows. 14 November 2026\nAviSynth Denoiser Analysis for Doom9tr (In-Translation) - A 2005 study on handling film grain and source noise using legacy AviSynth plugins. 15 November 2026"
+  },
+  {
+    "objectID": "en/index.html#upcoming-content",
+    "href": "en/index.html#upcoming-content",
+    "title": "Berk Acunas",
+    "section": " Upcoming Content",
+    "text": "Upcoming Content\nI am currently compiling documentation and video processing pipelines built with Python, VapourSynth, qaac and FFmpeg.\n\nVapourSynth Automation: Dynamic cropping with FFmpeg and OS-level IPC (vspipe) architecture.\nModern Encoding: High-quality HEVC/x265 encode workflows.\n\nDetailed documentation and project source codes will be published here soon.\n\n\nIcons by lucide.dev:"
+  },
+  {
     "objectID": "en/articles/astronomy/changing-apparent-size-of-the-sun-in-the-sky-the.html",
     "href": "en/articles/astronomy/changing-apparent-size-of-the-sun-in-the-sky-the.html",
     "title": "The Sun’s Changing Apparent Size in the Sky",
@@ -175,116 +287,39 @@
     "text": "Further Reading\n[1]: The Moon’s Apsidal Motion\n\nTranslated from Turkish with Smartcat AI assistance; reviewed and refined by the author (last edited 26 November 2026, v1.0)."
   },
   {
-    "objectID": "en/index.html",
-    "href": "en/index.html",
-    "title": "Berk Acunas",
+    "objectID": "tr/articles/astronomy/nature-of-small-sagittarius-star-cloud.html",
+    "href": "tr/articles/astronomy/nature-of-small-sagittarius-star-cloud.html",
+    "title": "Küçük Yay Yıldız Bulutu (M24)",
     "section": "",
-    "text": "Technical notes, projects and archives on software, open source, systems, computing and amateur astronomy."
+    "text": "2018 yazında ışık kirliliğinin İstanbul’a göre daha az olduğu Bodrum, Akçabük’te, gece 11 sularında dürbünle Yay Takımyıldızı’nda dolaşırken o güne kadar İstanbul’dan fark etmediğim Küçük Yay Yıldız Bulutu’nu bulmuştum. Dürbünden gördüğüm 5 derecelik alan içinde çoğunluğu sıcak mavi ve beyaz yıldızlardan oluşan 1000 kadar yıldız ışıl ışıl parlıyordu."
   },
   {
-    "objectID": "en/index.html#natural-sciences",
-    "href": "en/index.html#natural-sciences",
-    "title": "Berk Acunas",
-    "section": " Natural Sciences",
-    "text": "Natural Sciences\n\n Astronomy\n\nThe Changing Apparent Size of the Sun in the Sky - An amateur telescope photography study illustrating how the Sun’s angular size in the sky varies seasonally. 24 November 2026"
-  },
-  {
-    "objectID": "en/index.html#technical-guides",
-    "href": "en/index.html#technical-guides",
-    "title": "Berk Acunas",
-    "section": " Technical Guides",
-    "text": "Technical Guides\n\n Video Encoding\n From the Archive (2005)\n\nLambert’s DVD to DivX Encoding Guide (In-Translation) - Historical reference on early MPEG-4 encoding workflows. 14 November 2026\nAviSynth Denoiser Analysis for Doom9tr (In-Translation) - A 2005 study on handling film grain and source noise using legacy AviSynth plugins. 15 November 2026"
-  },
-  {
-    "objectID": "en/index.html#upcoming-content",
-    "href": "en/index.html#upcoming-content",
-    "title": "Berk Acunas",
-    "section": " Upcoming Content",
-    "text": "Upcoming Content\nI am currently compiling documentation and video processing pipelines built with Python, VapourSynth, qaac and FFmpeg.\n\nVapourSynth Automation: Dynamic cropping with FFmpeg and OS-level IPC (vspipe) architecture.\nModern Encoding: High-quality HEVC/x265 encode workflows.\n\nDetailed documentation and project source codes will be published here soon.\n\n\nIcons by lucide.dev:"
-  },
-  {
-    "objectID": "tr/index.html",
-    "href": "tr/index.html",
-    "title": "Berk Acunas",
+    "objectID": "tr/articles/astronomy/nature-of-small-sagittarius-star-cloud.html#ilk-gözlem",
+    "href": "tr/articles/astronomy/nature-of-small-sagittarius-star-cloud.html#ilk-gözlem",
+    "title": "Küçük Yay Yıldız Bulutu (M24)",
     "section": "",
-    "text": "Yazılım, bilişim, açık kaynak ve amatör astronomi üzerine teknik notlar, projeler ve arşivler."
+    "text": "2018 yazında ışık kirliliğinin İstanbul’a göre daha az olduğu Bodrum, Akçabük’te, gece 11 sularında dürbünle Yay Takımyıldızı’nda dolaşırken o güne kadar İstanbul’dan fark etmediğim Küçük Yay Yıldız Bulutu’nu bulmuştum. Dürbünden gördüğüm 5 derecelik alan içinde çoğunluğu sıcak mavi ve beyaz yıldızlardan oluşan 1000 kadar yıldız ışıl ışıl parlıyordu."
   },
   {
-    "objectID": "tr/index.html#doğa-bilimleri",
-    "href": "tr/index.html#doğa-bilimleri",
-    "title": "Berk Acunas",
-    "section": " Doğa Bilimleri",
-    "text": "Doğa Bilimleri\n\n Astronomi\n\nGüneş’in Gökyüzünde Değişen Görünür Büyüklüğü - Güneş’in gökyüzündeki açısal büyüklüğünün mevsimsel olarak nasıl değiştiğini gösteren amatör teleskop fotoğrafçılığı çalışması. 24 Kasım 2026"
+    "objectID": "tr/articles/astronomy/nature-of-small-sagittarius-star-cloud.html#tanım",
+    "href": "tr/articles/astronomy/nature-of-small-sagittarius-star-cloud.html#tanım",
+    "title": "Küçük Yay Yıldız Bulutu (M24)",
+    "section": "Tanım",
+    "text": "Tanım\nKüçük Yay Yıldız Bulutu, kendi başına bir oluşum değil. Bildiğimiz üzere, Güneş Samanyolu merkezinden yaklaşık 27.000 ışık yılı uzakta, galaksinin çekirdekten dışarı doğru kıvrılan spiral kollarından, dışımızdaki Perseus Kolu ile içimizdeki Yay – Karina Kolu arasında yer alan Orion Kolu üzerinde bulunuyor. Galakside sadece yıldızlar ve diğer cisimler bulunmaz, galaksinin iç kısımları ile aramızda devasa toz ve gaz bulutları bulunur ve bu toz ve gaz, galaksinin iç bölgelerinden gelen ışığın geçmesini engelleyerek görüşümüzü ciddi şekilde bozar. Bu nedenle, galaksi merkezinden yola çıkan her 10 milyar ile 1 trilyon görünür ışık (optik) fotonundan yalnızca 1 tanesi Güneş’e erişmektedir. Kalanı toz ve gaz bulutu tarafından engellenmektedir.\nKüçük Yay Yıldız Bulutu’nun bulunduğu gökyüzü bölgesinde Dünya ile bu yıldız bulutu arasındaki toz ve gaz bulutlarında, Dünya’dan galaksinin iç kısımlarına doğru, 10.000 ile 16.000 ışık yılı uzaklıktaki Yay - Karina Kolu’na kadar yoğunluğun çok düştüğü koridor şeklinde bir açıklık bulunmaktadır.\n\n\n\nM24 ve Samanyolu Kuş Bakışı Haritası\n\n\nBu koridor üzerinde toz ve gaz Samanyolu’nun diğer bölgelerine göre belirgin şekilde daha az olduğundan, galaksinin içlerine baktığımızda yıldız açısından çok zengin bir görünümle karşılaştığımız bu bölge Küçük Yay Yıldız Bulutu olarak isimlendirilmiştir. Messier kataloğunda ise 24. derin uzay cismidir (M24)."
   },
   {
-    "objectID": "tr/index.html#teknik-rehberler",
-    "href": "tr/index.html#teknik-rehberler",
-    "title": "Berk Acunas",
-    "section": " Teknik Rehberler",
-    "text": "Teknik Rehberler\n\n Video Encoding\n\nVapourSynth ve x265 ile Video Encoding\n\nBölüm 1: Temeller ve Tarihçe - 14 Aralık 2026\nBölüm 2: Python Ortamında VapourSynth Kurulumu - 17 Aralık 2026\nBölüm 3: Çekirdek VapourSynth Kütüphanesi - 18 Aralık 2026\nBölüm 4: VapourSynth Eklentilerinin Tarihçesi - 24 Aralık 2026\n\n\n Arşivden (2005)\n\nLambert’ın DVD’den DivX’e Encoding Rehberi - Erken dönem MPEG-4 kodlama iş akışlarına dair tarihsel kaynak. 14 Kasım 2026\nDoom9tr İçin AviSynth Denoiser Analizi - Eski AviSynth eklentileriyle film grenini ve kaynak gürültüsünü ele alan 2005 tarihli bir çalışma. 15 Kasım 2026\n\n\n\n Versiyon Kontrolü\n\nGit ile Dosya Versiyon Yönetimi - Git ile dosya versiyonunu geri/ileri sarma üzerine bir rehber. 18 Aralık 2026"
+    "objectID": "tr/articles/astronomy/nature-of-small-sagittarius-star-cloud.html#yıldızlararası-sönme-interstellar-extinction",
+    "href": "tr/articles/astronomy/nature-of-small-sagittarius-star-cloud.html#yıldızlararası-sönme-interstellar-extinction",
+    "title": "Küçük Yay Yıldız Bulutu (M24)",
+    "section": "Yıldızlararası Sönme (Interstellar Extinction)",
+    "text": "Yıldızlararası Sönme (Interstellar Extinction)\nAstrofizikte \\(A_V\\) ile sayısal olarak ifade edilir, görünür ışık bandındaki yıldızlararası sönme (interstellar extinction) miktarını gösterir.\n\\(A\\) (Absorption / Attenuation): Yıldızlararası tozun ışığı soğurması ve saçması yüzünden yaşanan parlaklık kaybıdır. Birimi kadirdir (magnitude).\n\\(V\\) (Visual band): İnsan gözünün en yüksek duyarlılığa sahip olduğu yeşil-sarı görünür ışık bandını (~550 nm dalga boyu) ifade eder.\nÖzetle, \\(A_V\\), aradaki toz bulutları yüzünden bu gök cismi, çıplak gözle / görünür ışıkta gerçekte olduğundan kaç kadir daha sönük görünüyor? sorusunun sayısal cevabını verir.\n\nKadir Ölçeği\nKadir ölçeği logaritmiktir: her 2,5 kadir artış ışığın 10 kat, her 5 kadir artış 100 kat azalması demektir (Formülü: \\(10^{0{,}4 \\times A_V}\\)).\n\n\n\n\n\n\n\n\n\nBölge\n\\(A_V\\) Değeri\nIşık Kaybı\nUlaşan Görünür Foton Oranı\n\n\n\n\nTozsuz uzay\n\\(0\\) kadir\n\\(1\\times\\) (kayıp yok)\n%100\n\n\nBaade Penceresi ya da M24’ün en açık kısmı\n\\(\\approx 1{,}5\\) kadir\n\\(\\approx 4\\times\\)\n~%25\n\n\nM24 (ortalama / kenarlara doğru)\n\\(\\approx 2{,}5\\) kadir\n\\(10\\times\\)\n~%10\n\n\nGalaktik Merkez\n\\(\\approx 25\\text{–}30\\) kadir\n\\(10^{10}\\text{ - }10^{12}\\times\\)\n10 milyar ile 1 trilyonda 1"
   },
   {
-    "objectID": "tr/index.html#hazırlanan-içerikler",
-    "href": "tr/index.html#hazırlanan-içerikler",
-    "title": "Berk Acunas",
-    "section": " Hazırlanan İçerikler",
-    "text": "Hazırlanan İçerikler\nŞu an Python, VapourSynth, qaac ve FFmpeg ile kurduğum video encoding pipeline’ı üzerine bir dökümana devam ediyorum.\n\nVapourSynth Otomasyonu: FFmpeg ile dinamik kırpma ve işletim sistemi düzeyinde IPC (vspipe) mimarisi.\nModern Encoding: Yüksek kaliteli HEVC/x265 kodlama iş akışları.\nSes Kodlama: qaac ile AAC-LC ve HE-AACv2 ses kodlama.\nLinux Sistem Yönetimi: Dosya Erişim İzinleri.\nWinUAE Amiga Emülatörü Kurulumu: Sıfırdan WinUAE Kurulum Rehberi.\n\nAyrıntılı dokümantasyon ve proje kaynak kodları yakında burada yayınlanacak.\n\n\nİkonlar: lucide.dev"
-  },
-  {
-    "objectID": "tr/articles/astronomy/changing-apparent-size-of-the-sun-in-the-sky-the.html",
-    "href": "tr/articles/astronomy/changing-apparent-size-of-the-sun-in-the-sky-the.html",
-    "title": "Güneş’in Gökyüzünde Değişen Görünür Büyüklüğü",
-    "section": "",
-    "text": "Bu yazının İngilizce sürümü de mevcuttur."
-  },
-  {
-    "objectID": "tr/articles/astronomy/changing-apparent-size-of-the-sun-in-the-sky-the.html#çalışmanın-amacı",
-    "href": "tr/articles/astronomy/changing-apparent-size-of-the-sun-in-the-sky-the.html#çalışmanın-amacı",
-    "title": "Güneş’in Gökyüzünde Değişen Görünür Büyüklüğü",
-    "section": "Çalışmanın Amacı",
-    "text": "Çalışmanın Amacı\nBu çalışmada, Dünya’nın Güneş çevresindeki yörüngesinde Güneş’e en yakın ve en uzak olduğu tarihlerde teleskop ile fotoğraflarının çekilmesi ve bu fotoğraflar üzerinde yapılacak karşılaştırma ile yıldızın çapındaki değişimin görüntülenmesi amaçlanmıştır. Çalışmadaki fotoğraflar, ön-açıklığına Baader Beyaz Işık Güneş Filtresi bağlı Skywatcher 8” Explorer aynalı teleskop objektif olarak kullanılarak, teleskoba prime-focus metodu ile bağlı Canon EOS 650D fotoğraf makinesi ile alınmıştır."
-  },
-  {
-    "objectID": "tr/articles/astronomy/changing-apparent-size-of-the-sun-in-the-sky-the.html#başlarken-daha-kolay-bir-hedef-olarak-uydumuz-ay",
-    "href": "tr/articles/astronomy/changing-apparent-size-of-the-sun-in-the-sky-the.html#başlarken-daha-kolay-bir-hedef-olarak-uydumuz-ay",
-    "title": "Güneş’in Gökyüzünde Değişen Görünür Büyüklüğü",
-    "section": "Başlarken Daha Kolay Bir Hedef Olarak Uydumuz Ay",
-    "text": "Başlarken Daha Kolay Bir Hedef Olarak Uydumuz Ay\nGökyüzünde bize en tanıdık iki cisim için zorlanmadan Güneş ve Ay’dır diyebiliriz. Yıldızlar, asterizmler ve takımyıldızlarını da tanıyabiliriz ancak çoğunu isimleri ile bilmeyiz. Geceleri Ay’a baktığımızda Ay’ın evrelerinin olduğunu henüz çok küçük yaşta öğreniriz. Ancak Ay’ın gökyüzünde zaman zaman daha büyük ya da daha küçük göründüğünü farketmek için daha keskin bir gözlemci olmak gerekir. Buradaki daha büyük olma hali Ay doğarken ve ufka yakınken bir göz yanılsaması olarak Ay’ı daha büyük algılamamızdan farklı bir durumdur. Biri algısal bir yanılsamayken diğerinde Ay bize gerçekten daha yakın ya da daha uzak olduğu için gökyüzünde daha büyük ya da daha küçük görünür. Modern çağda astronomi geliştirken Ay’ın en büyük göründüğü haline Süper-Ay, en küçük göründüğü haline ise Mikro-Ay demişler. Ay’ın gökyüzündeki görünür boyutundaki bu değişim Dünya çevresindeki yörüngesinin elips şeklinde olmasından kaynaklanır. Yörünge düzlemi boyunca 1 tam tur atarken Ay Dünya’ya yaklaşır ve uzaklaşır. En yakın olduğu konuma yerberi (perigee), en uzak olduğu konuma da yeröte (apogee) denilir.\n\n Ay’ın Eliptik Yörüngesi ve Apsis Hareketi [1]"
-  },
-  {
-    "objectID": "tr/articles/astronomy/changing-apparent-size-of-the-sun-in-the-sky-the.html#dünyanın-güneş-çevresindeki-yörüngesi",
-    "href": "tr/articles/astronomy/changing-apparent-size-of-the-sun-in-the-sky-the.html#dünyanın-güneş-çevresindeki-yörüngesi",
-    "title": "Güneş’in Gökyüzünde Değişen Görünür Büyüklüğü",
-    "section": "Dünya’nın Güneş Çevresindeki Yörüngesi",
-    "text": "Dünya’nın Güneş Çevresindeki Yörüngesi\nŞimdi, buraya kadar üzerinden kısaca geçtiğimiz astronomi bilgimizi Güneş’e uyarlarsak, Dünya Güneş’in çevresinde dönerken Güneş de gökyüzünde büyüyüp küçülüyor mudur?\nGene eski bilgilerimizden hatırlayacak olursak Dünya’nın Güneş çevresindeki yörüngesi de, aynı Ay’ın Dünya çevresindeki yörüngesinde olduğu gibi eliptiktir.\n\n Mevsimler\n\nHer ne kadar Dünya’nın yörüngesi eliptik olsa da yörünge dışmerkezliği (eccentricity) 0.0167 gibi çok düşük bir değerdedir. Dünya’nın yörüngesi aslında kusursuz bir çembere çok yakındır. Eğer, bir kağıdın üzerine Dünya’nın yörüngesini muntazam şekilde çizseydik gözümüz bunu mükemmel bir çemberden ayırt edemezdi. Güneş Sistemi’ndeki gezegen yörüngeleri ile ilgili genel bir fikir edinmek için Dünya’nın yörünge dışmerkezliğini diğer gezegenlerin yörünge dışmerkezlik değerleri ile karşılaştırabiliriz. Buna göre; Venüs’ün dışmerkezliği 0.0068 ile Dünya’dan bile daha çemberken, Mars’ınki 0.0934 ve Merkür’ün ise 0.2056 gibi çok daha eliptik değerlere sahiptir.\n\n Güneş Sistemi İç Gezegen Yörüngeleri | centerplanetarysciences.org\n\nDünya’nın dışmerkezliği çok düşük olsa da, astronomik ölçekte bu çok düşük değer önemli farka neden olur. Dünya yörüngesinde Güneş’e en yakın olduğu günberi (perihelion) noktasında yıldızına uzaklığı 147.1 milyon km’yken, en uzak olduğu günöte (aphelion) noktasında 152,1 milyon km’dir. Dünya, Güneş çevresindeki yörüngesinde her 1 turda Güneş’e 5 milyon km. yaklaşıp uzaklaşmaktadır. Bu mesafe Güneş’e ortalama (mean distance) uzaklığının yaklaşık %3,3’üne karşılık gelir ve bunun bir sonucu olarak Güneş de aynı Ay gibi gökyüzünde dönemsel olarak büyür ve küçülür.\n\n Dünya’nın Güneş Çevresindeki Yörüngesi | Britannica\n\n\nDünya’nın Gerçek Zamanlı Güneş’e Uzaklığı\n\nGözlem noktamızdan baktığımızda üç boyutlu derinliği doğrudan algılayamadığımızdan gökyüzündeki cisimlerin büyüklüklerini açısal olarak ölçmekteyiz. Dünya, tam 1 tur attığı sürede Güneş’e uzaklığının nasıl %3.3’ü kadar yaklaşıp uzaklaşıyorsa gökyüzündeki açısal büyüküğü de ortalama büyüklüğünün %3.3’ü oranında değişir. Dünya Güneş’e en yakın olduğu günberi (perihelion) noktasından, kış ekinoksundan yaklaşık 10 gün kadar sonra 5 Ocak gibi geçer. Bu sırada Güneş’in gökyüzündeki açısal büyüklüğü 32' 32\" (32 yaydakikası 32 yaysaniyesine) ulaşır. En uzak günöte (aphelion) noktasından ise yaz ekinoksundan yaklaşık 10 gün kadar sonra 3 Temmuz gibi geçer ve bu konumdayken 31’ 28” açısal büyüklüktedir. (Tek tırnak ’ yaydakikası, çift tırnak ” yaysaniyesi için kullanılır. 1 derece 60 yaydakikasına ve 60 yaysaniyesi 1 yaydakikasına eşittir. 3600 yaysaniyesi 1 derecedir) Güneş günberi ve günöte noktaları arasında gökyüzünde 1 yaydakikası ya da 1 derecenin 1/60’ı kadar büyür ve küçülür. Bu açısal büyüklük tam da insan gözünün algılayabildiği en küçük açısal farka karşılık gelir."
-  },
-  {
-    "objectID": "tr/articles/astronomy/changing-apparent-size-of-the-sun-in-the-sky-the.html#amatör-astronominin-sürece-dahil-olduğu-nokta",
-    "href": "tr/articles/astronomy/changing-apparent-size-of-the-sun-in-the-sky-the.html#amatör-astronominin-sürece-dahil-olduğu-nokta",
-    "title": "Güneş’in Gökyüzünde Değişen Görünür Büyüklüğü",
-    "section": "Amatör Astronominin Sürece Dahil Olduğu Nokta",
-    "text": "Amatör Astronominin Sürece Dahil Olduğu Nokta\n\nBu çalışmaya kışın 11 Ocak 2020’de Dünya yörüngesinde Güneş’e en yakın konuma geldiğinde Güneş’i çekerek başladım. Yazın 5 Temmuz 2020’de Dünya Güneş’e en uzak konumdan geçerken tamamladım. En yakın ve en uzak konumları arasında Güneş’in gökyüzündeki açısal büyüklüğü 32.5 yaydakika ile 31.4 yaydakika arasında değişiyor. Çalışmadaki amacım Güneş’in açısal büyüklüğündeki bu 1.1 yay dakikalık farkı hazırladığım çeşitli grafiklerle göstermekti.\n– 24 Temmuz 2020 İstanbul (Çalışma dosyalarını son kez drive’a yüklerken)\n\nTeleskop ile doğrudan Güneş’e nişan almanın sonuçları tesadüfe yer bırakmayacak şekilde son derece trajiktir. Okulerden bir anlık bile bakmak, retinada kalıcı hasara ve ciddi ya da kalıcı görme kaybına yol açabilir. Güneş gözlemi yapmak için gözlem amacına uygun farklı türde filtreler kullanılır. Bu filtreler teleskobun ön-açıklığına (aperture) takılır. Böylece, okulerden Güneş gözlemi yapmak risksiz ve sağlıklı hale gelir. Amatör astronomlarca en yaygın kullanılan iki filtre türü Beyaz Işık Filtresi ile H-Alpha Filtresi’dir. H-Alpha Filtresi, Güneş yüzeyinin hemen üzerinde bulunan kromosfer tabakasındaki filament akıntılarını canlı olarak gözlemlemeyi sağlar ve bu yazının konusu dışında olduğundan ilgilenenler bu filtre türü ile ilgili ayrıca araştırma yapabilirler.\nBeyaz Işık Filtresi Güneş’in fotosferini (görünür yüzey) gösterir. Bu filtre ile Güneş diski ve yüzeyi, yüzeyindeki lekeler görüntülenebilir.\nBeyaz Işık Filtreleri astronomi gereçleri satan dükkanlardan ya da astronomi forumlarındaki güven duyulan satıcılardan astronomi dükkanlarına göre çok daha ucuza alınabilir.\n\n Baader Beyaz Işık Filtresi.\n\n\nBeyaz Işık Filtremi ilk teleskobumu aldıktan kısa bir süre sonra üyesi olduğu bir yerli astronomi forumundaki Satış bölümünden almıştım. Bu forumda, o tarihte Türkiye’de amatör astronomi dendiğinde ilk akla gelen isimler aktif olarak yazışıyorlardı ve onlardan onay almış filtreyi almaktan çekinmedim ancak bu filtre takılıyken, kullandığım süre boyunca asla çıplak gözle okulerden Güneş’e bakmadım. Her zaman kamera kullandım. Teleskobun açıklığına sıkıca oturtmak için karton ve ipi kendim ekledim.\n\n\n Teleskopun ön açıklığına sabitlenmiş Beyaz Işık Güneş Filtresi.\n\n\n Prime-Focus’ta takılı Fotoğraf Makinesi Elektronik Vizöründe Güneş\n\nKayıt alma ve işleme yöntemlerini, bu yazıda konuyu daha çeşitlendirmemek için atlıyorum. Her iki konuda ayrı birer yazının konusu olacak genişlikte konular."
-  },
-  {
-    "objectID": "tr/articles/astronomy/changing-apparent-size-of-the-sun-in-the-sky-the.html#karşılaştırmalar",
-    "href": "tr/articles/astronomy/changing-apparent-size-of-the-sun-in-the-sky-the.html#karşılaştırmalar",
-    "title": "Güneş’in Gökyüzünde Değişen Görünür Büyüklüğü",
-    "section": "Karşılaştırmalar",
-    "text": "Karşılaştırmalar\nGözleme başlarken ilk amaç, teleskobu tam olarak Güneş’e doğrultmak ve kameranın elektronik vizörüne Güneş’i düşürmek. Bu nedenle, ilk başta uzun enstantane ve yüksek ISO, Güneş’i vizörde bulmayı kolaylaştırır.\n\nParlak Güneş\n\n Başlarken henüz enstantane ve ISO ayarları yapılmadığından yüzeyi seçilemeyecek kadar parlak çıkan Güneş\n\nArtık sonuç bölümüne geçebiliriz. Fotoğrafları kameradan aldıktan ve stack’leme ile format değiştirme işlemlerini tamamladıktan sonra Photoshop’da tekrardan açtım. Fotoğraflarda Güneş bembeyazdı. Aşağıdaki fotoğraflardaki rengini estetik kaygıyla, gözümüzle gördüğümüz renge yakınlaştırmak için Photoshop’da yapay olarak verdim.\nBilindiği üzere Güneş tüm renklerde ışıma yapar ve tüm renklerin bir arada bulunduğu renk beyaz rengi olduğundan Güneş’in rengi beyazdır. Gözümüzle gökyüzünde gördüğümüz sarıya çalan rengi atmosferdeki gazların Güneş’ten gelen mavi dalga boylarını saçması (Rayleigh saçılması) sonucu oluşur. Gözümüze ulaşan ışıkta kırmızı, turuncu ve sarı dalga boyları çoğunlukta kalır.\n\n \n\n\n\nÜst üste bindirilmiş en uzak ve en yakın Güneş\n\n Büyüklük farkının belli olması için arkadaki Güneş daha koyu.\n\n\n\nYarılardan yan yana hizalanmış en uzak ve en yakın Güneş"
-  },
-  {
-    "objectID": "tr/articles/astronomy/changing-apparent-size-of-the-sun-in-the-sky-the.html#karşılaştırmalara-en-büyük-ve-en-küçük-ayın-eklenmesi",
-    "href": "tr/articles/astronomy/changing-apparent-size-of-the-sun-in-the-sky-the.html#karşılaştırmalara-en-büyük-ve-en-küçük-ayın-eklenmesi",
-    "title": "Güneş’in Gökyüzünde Değişen Görünür Büyüklüğü",
-    "section": "Karşılaştırmalara En Büyük ve En Küçük Ay’ın Eklenmesi",
-    "text": "Karşılaştırmalara En Büyük ve En Küçük Ay’ın Eklenmesi\nAy’ı da ekleyelim mi?\n\n \n\n\nAy fotoğraflarında Ay, Dolunay değil Dolunay’dan önceki gün evresinde. Çalışmayı yaptığım tarihte arşivimde super ve micro Ay fotoğrafları için Dolunay evresinde çekilmiş Ay fotoğrafları bulamadım. Bu nedenle en yakın ve uzak konumdayken Dolunay’a en yakın olduğu evrede çektiğim fotoğrafları kullandım."
-  },
-  {
-    "objectID": "tr/articles/astronomy/changing-apparent-size-of-the-sun-in-the-sky-the.html#güneş-tutulması-türlerinin-çekilen-en-yakın-ve-en-uzak-güneş-ve-ay-fotoğrafları-kullanılarak-ispatı",
-    "href": "tr/articles/astronomy/changing-apparent-size-of-the-sun-in-the-sky-the.html#güneş-tutulması-türlerinin-çekilen-en-yakın-ve-en-uzak-güneş-ve-ay-fotoğrafları-kullanılarak-ispatı",
-    "title": "Güneş’in Gökyüzünde Değişen Görünür Büyüklüğü",
-    "section": "Güneş Tutulması Türlerinin Çekilen En Yakın ve En Uzak Güneş ve Ay Fotoğrafları Kullanılarak İspatı",
-    "text": "Güneş Tutulması Türlerinin Çekilen En Yakın ve En Uzak Güneş ve Ay Fotoğrafları Kullanılarak İspatı\n\n Güneş Tutulması Türleri\n\nYukarıdaki fotoğrafı referans alarak Güneş Tutulması türlerinin üzerinden tek tek geçelim isterseniz:\n\nTam Güneş Tutulması: Ay’ın Güneş’in tamamını örtmesi gerek. Fotoğraftaki karşılığı:\n\nLargest Sun vs Largest Moon\nSmallest Sun vs Largest Moon\nSonuç: Süper-Ay Güneş’in tüm büyüklüklerini örtecek kadar büyük ve bu tür Güneş tutulması için Güneş'in büyüklüğünden bağımsız olarak Ay'ın büyüklüğü önemli.\n\nHalkalı Güneş Tutulması: Güneş Ay tarafından tamamen örtülemediğinde gerçekleşir. Fotoğraftaki karşılığı:\n\nLargest Sun vs Smallest Moon\nSmallest Sun vs Smallest Moon\nSonuç: Ay’ın en küçük hali Güneş’in en küçük halinden küçüktür. Ay küçük olduğunda Güneş'in büyüklüğünden bağımsız olarak Halkalı Güneş Tutulması kaçınılmaz olur.\n\nParçalı Güneş Tutulması: Bu tutulma türünde Ay Güneş’in tam önünden geçmez ve Güneş’in bir parçası örtülür. Örtülen kısım ile açıktaki kısmı ayıran terminatör çizgisi yay şeklindedir. Güneş hilal ya da yarım daire şeklinde görünür. Parçalı Güneş Tutulması’nda Ay ve Güneş’in büyüklükleri doğrudan bir rol oynamaz.\n\nBaşka bir çalışmada görüşmek üzere.\nKasım 2026\n\n\nİleri Okuma\n\n[1]: Ay’ın Apsis Hareketi"
+    "objectID": "tr/articles/astronomy/nature-of-small-sagittarius-star-cloud.html#yapay-zeka-ile-astronomi",
+    "href": "tr/articles/astronomy/nature-of-small-sagittarius-star-cloud.html#yapay-zeka-ile-astronomi",
+    "title": "Küçük Yay Yıldız Bulutu (M24)",
+    "section": "Yapay Zeka ile Astronomi",
+    "text": "Yapay Zeka ile Astronomi\nYapay zekayı 1 yıldır ilgilendiğim her konuda yoğun olarak kullanıyorum. Bu süreçte yapay zekayı, istediklerimi yapması için körleme kullanmaktan ziyade, faydasını ve zararını gördüğüm yönlerini keşfetmeye ve yapay zeka araçlarının yeteneklerini ve kullanımlarını öğrenmeye çalışarak kullandım. Arka planında ne olup bittiğini bilmediğim birçok konuda beni aydınlatması için yapay zekaya başvurdum. Yapay zekadan aldığım bilgilerin kaynaklarını anlamlandırabildiğim sürece yapay zekadan istedim ve mümkün olduğunca sağlamalarını yaptım. Küçük Yay Yıldız Bulutu’nun gerçek tabiatı da bu konuların arasındaydı. Gemini’nin Nano Banana görsel üretme aracını ise, ismini Gemini kullanmaya başladığım ilk günden beri duymuş olsam da, yeteneklerini yeni yeni keşfetmeye başladım. Nano Banana’dan, Gemini ile Küçük Yay Yıldız Bulutu üzerine yazışmalarımızı esas alarak teknik seviyesi zorlamayacak ama düşük de olmayan bir görsel üretmesini istedim. Nano Banana da bu görseli oluşturdu ve hayal kırıklığına neden olmadı. Bu yazı da bu infografiğin verdiği esinle ortaya çıktı.\n\n\n\nKüçük Yay Yıldız Bulutu Teknik İnfografiği"
   },
   {
     "objectID": "tr/articles/encoding/lambert-s-dvd-to-divx-encoding-guide.html",

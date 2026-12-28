@@ -9,6 +9,14 @@ format:
     include-in-header:
       - text: |
           <meta property="og:image" content="https://berkacunas.github.io/assets/images/astronomy/nature-of-small-sagittarius-star-cloud/cover-of-small-sagittarius-star-cloud.jpeg">
+          
+          <style>
+            #quarto-document-content h2,
+            #quarto-document-content h3,
+            #quarto-document-content h4 {
+              display: flow-root;
+            }
+          </style>
 ---
 
 ![](/assets/images/astronomy/nature-of-small-sagittarius-star-cloud/cover-of-small-sagittarius-star-cloud.jpeg)

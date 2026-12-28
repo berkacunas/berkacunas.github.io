@@ -13,6 +13,31 @@ format:
 
 ![](/assets/images/astronomy/nature-of-small-sagittarius-star-cloud/cover-of-small-sagittarius-star-cloud.jpeg)
 
+::: {.float-md-end .ms-md-4 .mb-3 .p-2 .border .rounded .bg-light style="max-width: 320px; width: 100%; font-size: 0.88em;"}
+
+**Messier 24**  
+*Küçük Yay Yıldız Bulutu*
+
+![M24 bulucu haritası](/assets/images/astronomy/nature-of-small-sagittarius-star-cloud/m24-triatlas-aset.png){fig-alt="M24 bulucu haritası"}
+
+| Özellik | Değer |
+| :--- | :--- |
+| **Takımyıldız** | Yay (*Sagittarius*) |
+| **Tür** | Yıldız bulutu |
+| **Epok** | J2000.0 |
+| **Sağ Açıklık (RA)** | ~18h 16m 54s |
+| **Dik Açıklık (Dec)** | ~−18° 29′ |
+| **Görünür Kadir** | ~2,5 – 4,6 |
+| **Görünür Boyut** | ~1,5° – 2° × 1° |
+| **Uzaklık** | ~10.000 – 16.000 iy |
+| **Genişlik** | ~300 – 600 iy |
+| **Diğer Adları** | IC 4715 *(küme: NGC 6603)* |
+| **Keşif** | C. Messier (20 Haziran 1764) |
+
+: {.table .table-sm .mb-0}
+
+:::
+
 ## İlk Gözlem
 2018 yazında ışık kirliliğinin İstanbul'a göre daha az olduğu Bodrum, Akçabük'te, gece 11 sularında dürbünle Yay Takımyıldızı'nda dolaşırken o güne kadar İstanbul'dan fark etmediğim Küçük Yay Yıldız Bulutu'nu bulmuştum. Dürbünden gördüğüm 5 derecelik alan içinde çoğunluğu sıcak mavi ve beyaz yıldızlardan oluşan 1000 kadar yıldız ışıl ışıl parlıyordu.
 

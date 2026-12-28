@@ -7,7 +7,7 @@ last-edited: "2026-12-25"
 format:
   html:
     grid:
-      body-width: 1000px
+      body-width: 900px
     include-in-header:
       - text: |
           <meta property="og:image" content="https://berkacunas.github.io/assets/images/astronomy/nature-of-small-sagittarius-star-cloud/cover-of-small-sagittarius-star-cloud.jpeg">
